@@ -1,1 +1,0 @@
-Prebuilt CGO binaries
