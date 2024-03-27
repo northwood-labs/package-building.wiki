@@ -11,3 +11,7 @@ This will allow us to build `.apk`, `.deb`, and `.rpm` packages for both `linux/
 For packages that already publish builds as GitHub releases, we use [download-asset](https://github.com/northwood-labs/download-asset) to download the asset, extract it, and pull out the binary we care about.
 
 To do this, we define a new `download.sh` file. This file calls `download-asset` to perform the downloads. The `download.sh` file is executed by GoReleaser as a pre-build step.
+
+## Uploading to repository
+
+TBD
