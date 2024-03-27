@@ -1,14 +1,14 @@
 Only non-end-of-life OS releases are considered (e.g., CentOS Linux is dead). We are starting with this list, but will probably expand in the future for things that are reasonably maintainable.
 
-| OS       | Release   | End-of-life date                                  |
-|----------|-----------|---------------------------------------------------|
-| [Alpine] | 3.17      | [2024-11-22](https://endoflife.date/alpine)       |
-| [Alpine] | 3.18      | [2025-05-09](https://endoflife.date/alpine)       |
-| [Alpine] | 3.19      | [2025-11-01](https://endoflife.date/alpine)       |
-| [Amazon] | 2         | [2025-06-30](https://endoflife.date/amazon-linux) |
-| [Amazon] | 2023      | [2028-03-15](https://endoflife.date/amazon-linux) |
-| [Ubuntu] | 20.04 LTS | [2025-04-02](https://endoflife.date/ubuntu)       |
-| [Ubuntu] | 22.04 LTS | [2027-04-01](https://endoflife.date/ubuntu)       |
+| OS       | Release   | End-of-life date                                  | Package manager |
+|----------|-----------|---------------------------------------------------|-----------------|
+| [Alpine] | 3.17      | [2024-11-22](https://endoflife.date/alpine)       | `apk`           |
+| [Alpine] | 3.18      | [2025-05-09](https://endoflife.date/alpine)       | `apk`           |
+| [Alpine] | 3.19      | [2025-11-01](https://endoflife.date/alpine)       | `apk`           |
+| [Amazon] | 2         | [2025-06-30](https://endoflife.date/amazon-linux) | `yum`           |
+| [Amazon] | 2023      | [2028-03-15](https://endoflife.date/amazon-linux) | `dnf`           |
+| [Ubuntu] | 20.04 LTS | [2025-04-02](https://endoflife.date/ubuntu)       | `apt-get`       |
+| [Ubuntu] | 22.04 LTS | [2027-04-01](https://endoflife.date/ubuntu)       | `apt-get`       |
 
 > [!IMPORTANT]
 > We will build exclusively for 64-bit ARM (`arm64`) and Intel-compatible (`amd64`) CPU architectures. If you need support for anything outside of those two, you should look elsewhere.
