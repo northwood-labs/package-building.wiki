@@ -84,7 +84,7 @@
 |   | [sops](https://github.com/mozilla/sops)                                                                     | latest  | Go         | :white_check_mark: |
 |   | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: |
 |   | [taplo](https://github.com/tamasfe/taplo)                                                                   | latest  | Rust       | :white_check_mark: |
-|   | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: |
+| ✓  | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: |
 |   | [terraform-docs](https://github.com/terraform-docs/terraform-docs)                                          | latest  | Go         | :white_check_mark: |
 |   | [terraform](https://github.com/hashicorp/terraform)                                                         | latest  | Meta       | :white_check_mark: |
 |   | [terraformer](https://github.com/GoogleCloudPlatform/terraformer)                                           | latest  | Go         | :white_check_mark: |
