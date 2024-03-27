@@ -22,3 +22,7 @@ Only non-end-of-life OS releases are considered (e.g., CentOS Linux is dead). We
 * [AlmaLinux](https://hub.docker.com/_/almalinux) (binary compat with RHEL)
 * [Debian](https://hub.docker.com/_/debian)
 * [Fedora](https://hub.docker.com/_/fedora)
+
+[Alpine]: https://hub.docker.com/_/alpine
+[Amazon]: https://hub.docker.com/_/amazonlinux
+[Ubuntu]: https://hub.docker.com/_/ubuntu
