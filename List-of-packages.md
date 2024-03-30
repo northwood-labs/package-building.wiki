@@ -95,16 +95,16 @@
 |   | [tflint-ruleset-azurerm](https://github.com/terraform-linters/tflint-ruleset-azurerm)                       | latest  | Go         | :white_check_mark: | `15:20` |
 |   | [tflint-ruleset-google](https://github.com/terraform-linters/tflint-ruleset-google)                         | latest  | Go         | :white_check_mark: | `15:30` |
 | ✓ | [tflint](https://github.com/terraform-linters/tflint)                                                       | latest  | Go         | :white_check_mark: | `15:40` |
-|   | [tfschema](https://github.com/minamijoyo/tfschema)                                                          | latest  | Go         | :white_check_mark: | `15:50` |
-|   | [tomljson](https://github.com/pelletier/go-toml/v2/cmd/tomljson)                                            | latest  | Go         | :white_check_mark: | `16:00` |
-|   | [trivy](https://github.com/aquasecurity/trivy)                                                              | latest  | Go         | :white_check_mark: | `16:10` |
-|   | [trufflehog](https://github.com/trufflesecurity/trufflehog)                                                 | latest  | Go         | :white_check_mark: | `16:20` |
+| ✓ | [tfschema](https://github.com/minamijoyo/tfschema)                                                          | latest  | Go         | :white_check_mark: | `15:50` |
+| ✓ | [tomljson](https://github.com/pelletier/go-toml/v2/cmd/tomljson)                                            | latest  | Go         | :white_check_mark: | `16:00` |
+| ✓ | [trivy](https://github.com/aquasecurity/trivy)                                                              | latest  | Go         | :white_check_mark: | `16:10` |
+| ✓ | [trufflehog](https://github.com/trufflesecurity/trufflehog)                                                 | latest  | Go         | :white_check_mark: | `16:20` |
 |   | [ttyd](https://github.com/tsl0922/ttyd)                                                                     | latest  | C/C++      |        :x:         | `16:30` |
 |   | [unconvert](https://github.com/mdempsky/unconvert)                                                          | latest  | Go         |        :x:         | `16:40` |
 |   | [vhs](https://github.com/charmbracelet/vhs)                                                                 | latest  | Go         |        :x:         | `16:50` |
 |   | [webp](https://developers.google.com/speed/webp/docs/compiling)                                             | latest  | C/C++      |        :x:         | `17:00` |
-|   | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
-|   | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
+| ✓ | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
+| ✓ | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
 <!--
 better-bash
