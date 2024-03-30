@@ -1,113 +1,130 @@
-| ✓ | Package                                                                                                     | Version | Toolchain  |    Has Release?    | Runs    |
-|:-:|-------------------------------------------------------------------------------------------------------------|---------|------------|:------------------:|---------|
-|   | [1password-cli](https://developer.1password.com/docs/cli)                                                   | latest  | N/A        | :white_check_mark: | `00:00` |
-|   | [actionlint](https://github.com/rhysd/actionlint)                                                           | latest  | Go         | :white_check_mark: | `00:10` |
-|   | [amazon-cloudwatch-agent](https://github.com/aws/amazon-cloudwatch-agent)                                   | latest  | Go         |        :x:         | `00:20` |
-|   | [amazon-ssm-agent](https://github.com/aws/amazon-ssm-agent)                                                 | latest  | Go         |        :x:         | `00:30` |
-|   | [aws-session-manager-plugin](https://github.com/aws/session-manager-plugin)                                 | latest  | Go         |        :x:         | `00:40` |
-|   | [aws-vault](https://github.com/99designs/aws-vault)                                                         | latest  | Go         | :white_check_mark: | `00:50` |
-|   | [awscli](https://github.com/aws/aws-cli)                                                                    | latest  | Python     | :white_check_mark: | `01:00` |
-|   | [bash@5.2](https://www.gnu.org/software/bash/)                                                              | v5.2    | C/C++      |        :x:         | `01:10` |
-|   | [bat](https://github.com/sharkdp/bat)                                                                       | latest  | Rust       | :white_check_mark: | `01:20` |
-|   | [bats-core](https://github.com/bats-core/bats-core)                                                         | latest  | Bash       |        :x:         | `01:30` |
-|   | [benchstat](https://golang.org/x/perf/cmd/benchstat)                                                        | latest  | Go         |        :x:         | `01:40` |
-|   | [btop](https://github.com/aristocratos/btop)                                                                | latest  | C/C++      |        :x:         | `01:50` |
-|   | [cfn-lint](https://github.com/aws-cloudformation/cfn-lint)                                                  | latest  | Python     |        :x:         | `02:00` |
-|   | [chag](https://github.com/mtdowling/chag)                                                                   | latest  | Bash       |        :x:         | `02:10` |
-|   | [chamber](https://github.com/segmentio/chamber)                                                             | latest  | Go         | :white_check_mark: | `02:20` |
-|   | [chromium](https://www.chromium.org/Home/)                                                                  | latest  | C/C++      | :white_check_mark: | `02:30` |
-|   | [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke)                                                    | latest  | Go         | :white_check_mark: | `02:40` |
-|   | [cmark-gfm](https://github.com/github/cmark-gfm)                                                            | latest  | C/C++      |        :x:         | `02:50` |
-|   | [container-diff](https://github.com/GoogleContainerTools/container-diff)                                    | latest  | Go         |        :x:         | `03:00` |
-|   | [cosign](https://github.com/sigstore/cosign)                                                                | latest  | Go         | :white_check_mark: | `03:10` |
-|   | [crane](https://github.com/google/go-containerregistry)                                                     | latest  | Go         |        :x:         | `03:20` |
-|   | [direnv](https://github.com/direnv/direnv)                                                                  | latest  | Go         | :white_check_mark: | `03:30` |
-|   | [dive](https://github.com/wagoodman/dive)                                                                   | latest  | Go         | :white_check_mark: | `03:40` |
-|   | [docker-buildx](https://github.com/docker/buildx)                                                           | latest  | Go         | :white_check_mark: | `03:50` |
-|   | [docker-compose](https://github.com/docker/compose)                                                         | latest  | Go         | :white_check_mark: | `04:00` |
-|   | [driftwood](https://github.com/trufflesecurity/driftwood)                                                   | latest  | Go         | :white_check_mark: | `04:10` |
-|   | [duck](https://duck.sh)                                                                                     | latest  | N/A        | :white_check_mark: | `04:20` |
-|   | [editorconfig-checker](https://github.com/editorconfig-checker/editorconfig-checker)                        | latest  | Go         | :white_check_mark: | `04:30` |
-|   | [eza](https://github.com/eza-community/eza)                                                                 | latest  | Rust       | :white_check_mark: | `04:40` |
-|   | [fd](https://github.com/sharkdp/fd)                                                                         | latest  | Rust       | :white_check_mark: | `04:50` |
-|   | [ffmpeg](https://ffmpeg.org)                                                                                | latest  | C/C++      |        :x:         | `05:00` |
-|   | [firefox](https://firefox.com)                                                                              | latest  | C/C++      | :white_check_mark: | `05:10` |
-|   | [freeze](https://github.com/charmbracelet/freeze)                                                           | latest  | Go         | :white_check_mark: | `05:20` |
-|   | [fselect](https://github.com/jhspetersson/fselect)                                                          | latest  | Rust       |        :x:         | `05:30` |
-|   | [fzf](https://github.com/junegunn/fzf)                                                                      | latest  | Go         | :white_check_mark: | `05:40` |
-|   | [gh](https://github.com/cli/cli)                                                                            | latest  | Go         | :white_check_mark: | `05:50` |
-|   | [git-cliff](https://github.com/orhun/git-cliff)                                                             | latest  | Rust       | :white_check_mark: | `06:00` |
-|   | [go-binsize-treemap](https://github.com/nikolaydubina/go-binsize-treemap)                                   | latest  | Go         |        :x:         | `06:10` |
-|   | [go-consistent](https://github.com/quasilyte/go-consistent)                                                 | latest  | Go         |        :x:         | `06:20` |
-|   | [go-cover-treemap](https://github.com/nikolaydubina/go-cover-treemap)                                       | latest  | Go         |        :x:         | `06:30` |
-|   | [gocovsh](https://github.com/orlangure/gocovsh)                                                             | latest  | Go         | :white_check_mark: | `06:40` |
-|   | [godoc](https://golang.org/x/tools/cmd/godoc)                                                               | latest  | Go         |        :x:         | `06:50` |
-|   | [golangci-lint](https://github.com/golangci/golangci-lint)                                                  | latest  | Go         | :white_check_mark: | `07:00` |
-|   | [golines](https://github.com/segmentio/golines)                                                             | latest  | Go         | :white_check_mark: | `07:10` |
-|   | [gommit](https://github.com/antham/gommit)                                                                  | latest  | Go         |        :x:         | `07:20` |
-|   | [google-chrome](https://google.com/chrome/)                                                                 | latest  | C/C++      | :white_check_mark: | `07:30` |
-|   | [goplicate](https://github.com/ilaif/goplicate)                                                             | latest  | Go         | :white_check_mark: | `07:40` |
-|   |                                                                                                             |         |            |                    | `07:50` |
-|   | [goreleaser-pro](https://goreleaser.com/pro/)                                                               | latest  | N/A        | :white_check_mark: | `08:00` |
-|   | [goreleaser](https://github.com/goreleaser/goreleaser)                                                      | latest  | Go         | :white_check_mark: | `08:10` |
-|   | [gosec](https://github.com/securego/gosec/v2/cmd/gosec)                                                     | latest  | Go         | :white_check_mark: | `08:20` |
-|   | [gotestsum](https://github.com/gotestyourself/gotestsum)                                                    | latest  | Go         | :white_check_mark: | `08:30` |
-|   | [govulncheck](https://golang.org/x/vuln/cmd/govulncheck)                                                    | latest  | Go         |        :x:         | `08:40` |
-|   | [gum](https://github.com/charmbracelet/gum)                                                                 | latest  | Go         | :white_check_mark: | `08:50` |
-|   | [hadolint](https://github.com/hadolint/hadolint)                                                            | latest  | Haskell    | :white_check_mark: | `09:00` |
-|   | [hcledit](https://github.com/minamijoyo/hcledit)                                                            | latest  | Go         | :white_check_mark: | `09:10` |
-|   | [htop](https://github.com/htop-dev/htop)                                                                    | latest  | C/C++      |        :x:         | `09:20` |
-|   | [hugo-extended](https://github.com/gohugoio/hugo)                                                           | latest  | Cgo        | :white_check_mark: | `09:30` |
-|   | [hugo](https://github.com/gohugoio/hugo)                                                                    | latest  | Go         | :white_check_mark: | `09:40` |
-|   | [iam-policy-json-to-terraform](https://github.com/flosell/iam-policy-json-to-terraform)                     | latest  | Go         |        :x:         | `09:50` |
-|   | [iamlive](https://github.com/iann0036/iamlive)                                                              | latest  | Go         | :white_check_mark: | `10:00` |
-|   | [infracost](https://github.com/infracost/infracost)                                                         | latest  | Go         | :white_check_mark: | `10:10` |
-|   | [jenkins-remoting-runner.jar](https://repo.jenkins-ci.org/artifactory/public/org/jenkins-ci/main/remoting/) | latest  | Java       | :white_check_mark: | `10:20` |
-|   | [jp](https://github.com/jmespath-community/jp)                                                              | latest  | Go         | :white_check_mark: | `10:30` |
-|   | [jq](https://github.com/jqlang/jq)                                                                          | latest  | C/C++      | :white_check_mark: | `10:40` |
-|   | [lefthook](https://github.com/evilmartians/lefthook)                                                        | latest  | Go         | :white_check_mark: | `10:50` |
-|   | [licensei](https://github.com/goph/licensei)                                                                | latest  | Go         | :white_check_mark: | `11:00` |
-|   | [lychee](https://github.com/lycheeverse/lychee/)                                                            | latest  | Rust       | :white_check_mark: | `11:10` |
-|   | [msedge](https://www.microsoft.com/en-us/edge/download?form=MA13FJ)                                         | latest  | C/C++      | :white_check_mark: | `11:20` |
-|   | [ncdu](https://dev.yorhel.nl/ncdu)                                                                          | latest  | Zig        | :white_check_mark: | `11:30` |
-|   | [nfpm](https://github.com/goreleaser/nfpm)                                                                  | latest  | Go         | :white_check_mark: | `11:40` |
-|   | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
-|   | [osquery](https://github.com/osquery/osquery)                                                               | latest  | C/C++      | :white_check_mark: | `12:00` |
-|   | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
-|   | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
-|   | [playwright](https://github.com/microsoft/playwright)                                                       | latest  | TypeScript | :white_check_mark: | `12:30` |
-|   | [poetry](https://github.com/python-poetry/poetry)                                                           | latest  | Python     | :white_check_mark: | `12:40` |
-|   | [pre-commit](https://github.com/pre-commit/pre-commit)                                                      | latest  | Python     | :white_check_mark: | `12:50` |
-|   | [python@3.12](https://github.com/python/cpython)                                                            | v3.12   | C/C++      |        :x:         | `13:00` |
-|   | [reviewdog](https://github.com/reviewdog/reviewdog)                                                         | latest  | Go         |        :x:         | `13:10` |
-|   | [shellcheck](https://github.com/koalaman/shellcheck)                                                        | latest  | Haskell    | :white_check_mark: | `13:20` |
-|   | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
-|   | [smrcptr](https://github.com/nikolaydubina/smrcptr)                                                         | latest  | Go         |        :x:         | `13:40` |
-| ✓ | [sops](https://github.com/mozilla/sops)                                                                     | latest  | Go         | :white_check_mark: | `13:50` |
-| ✓ | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: | `14:00` |
-|   | [taplo](https://github.com/tamasfe/taplo)                                                                   | latest  | Rust       | :white_check_mark: | `13:10` |
-| ✓ | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: | `14:20` |
-| ✓ | [terraform-docs](https://github.com/terraform-docs/terraform-docs)                                          | latest  | Go         | :white_check_mark: | `14:30` |
-|   | [terraform](https://github.com/hashicorp/terraform)                                                         | latest  | Meta       | :white_check_mark: | `14:40` |
-|   | [terraformer](https://github.com/GoogleCloudPlatform/terraformer)                                           | latest  | Go         | :white_check_mark: | `14:50` |
-|   | [terragrunt](https://github.com/gruntwork-io/terragrunt)                                                    | latest  | Meta       | :white_check_mark: | `15:00` |
-|   | [tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws)                               | latest  | Go         | :white_check_mark: | `15:10` |
-|   | [tflint-ruleset-azurerm](https://github.com/terraform-linters/tflint-ruleset-azurerm)                       | latest  | Go         | :white_check_mark: | `15:20` |
-|   | [tflint-ruleset-google](https://github.com/terraform-linters/tflint-ruleset-google)                         | latest  | Go         | :white_check_mark: | `15:30` |
-| ✓ | [tflint](https://github.com/terraform-linters/tflint)                                                       | latest  | Go         | :white_check_mark: | `15:40` |
-| ✓ | [tfschema](https://github.com/minamijoyo/tfschema)                                                          | latest  | Go         | :white_check_mark: | `15:50` |
-| ✓ | [tomljson](https://github.com/pelletier/go-toml/v2/cmd/tomljson)                                            | latest  | Go         | :white_check_mark: | `16:00` |
-| ✓ | [trivy](https://github.com/aquasecurity/trivy)                                                              | latest  | Go         | :white_check_mark: | `16:10` |
-| ✓ | [trufflehog](https://github.com/trufflesecurity/trufflehog)                                                 | latest  | Go         | :white_check_mark: | `16:20` |
-|   | [ttyd](https://github.com/tsl0922/ttyd)                                                                     | latest  | C/C++      |        :x:         | `16:30` |
-|   | [unconvert](https://github.com/mdempsky/unconvert)                                                          | latest  | Go         |        :x:         | `16:40` |
-|   | [vhs](https://github.com/charmbracelet/vhs)                                                                 | latest  | Go         |        :x:         | `16:50` |
-|   | [webp](https://developers.google.com/speed/webp/docs/compiling)                                             | latest  | C/C++      |        :x:         | `17:00` |
-| ✓ | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
-| ✓ | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
+| ✓                                                       | Package                                                                                                     | Version | Toolchain  |    Has Release?    | Runs    |
+|---------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|---------|------------|:------------------:|---------|
+|                                                         | [1password-cli](https://developer.1password.com/docs/cli)                                                   | latest  | N/A        | :white_check_mark: | `00:00` |
+|                                                         | [actionlint](https://github.com/rhysd/actionlint)                                                           | latest  | Go         | :white_check_mark: | `00:10` |
+|                                                         | [amazon-cloudwatch-agent](https://github.com/aws/amazon-cloudwatch-agent)                                   | latest  | Go         |        :x:         | `00:20` |
+|                                                         | [amazon-ssm-agent](https://github.com/aws/amazon-ssm-agent)                                                 | latest  | Go         |        :x:         | `00:30` |
+|                                                         | [aws-session-manager-plugin](https://github.com/aws/session-manager-plugin)                                 | latest  | Go         |        :x:         | `00:40` |
+|                                                         | [aws-vault](https://github.com/99designs/aws-vault)                                                         | latest  | Go         | :white_check_mark: | `00:50` |
+|                                                         | [awscli](https://github.com/aws/aws-cli)                                                                    | latest  | Python     | :white_check_mark: | `01:00` |
+|                                                         | [bash@5.2](https://www.gnu.org/software/bash/)                                                              | v5.2    | C/C++      |        :x:         | `01:10` |
+|                                                         | [bat](https://github.com/sharkdp/bat)                                                                       | latest  | Rust       | :white_check_mark: | `01:20` |
+|                                                         | [bats-core](https://github.com/bats-core/bats-core)                                                         | latest  | Bash       |        :x:         | `01:30` |
+|                                                         | [benchstat](https://golang.org/x/perf/cmd/benchstat)                                                        | latest  | Go         |        :x:         | `01:40` |
+|                                                         | [btop](https://github.com/aristocratos/btop)                                                                | latest  | C/C++      |        :x:         | `01:50` |
+|                                                         | [cfn-lint](https://github.com/aws-cloudformation/cfn-lint)                                                  | latest  | Python     |        :x:         | `02:00` |
+|                                                         | [chag](https://github.com/mtdowling/chag)                                                                   | latest  | Bash       |        :x:         | `02:10` |
+|                                                         | [chamber](https://github.com/segmentio/chamber)                                                             | latest  | Go         | :white_check_mark: | `02:20` |
+|                                                         | [chromium](https://www.chromium.org/Home/)                                                                  | latest  | C/C++      | :white_check_mark: | `02:30` |
+|                                                         | [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke)                                                    | latest  | Go         | :white_check_mark: | `02:40` |
+|                                                         | [cmark-gfm](https://github.com/github/cmark-gfm)                                                            | latest  | C/C++      |        :x:         | `02:50` |
+|                                                         | [container-diff](https://github.com/GoogleContainerTools/container-diff)                                    | latest  | Go         |        :x:         | `03:00` |
+|                                                         | [cosign](https://github.com/sigstore/cosign)                                                                | latest  | Go         | :white_check_mark: | `03:10` |
+|                                                         | [crane](https://github.com/google/go-containerregistry)                                                     | latest  | Go         |        :x:         | `03:20` |
+|                                                         | [direnv](https://github.com/direnv/direnv)                                                                  | latest  | Go         | :white_check_mark: | `03:30` |
+|                                                         | [dive](https://github.com/wagoodman/dive)                                                                   | latest  | Go         | :white_check_mark: | `03:40` |
+|                                                         | [docker-buildx](https://github.com/docker/buildx)                                                           | latest  | Go         | :white_check_mark: | `03:50` |
+|                                                         | [docker-compose](https://github.com/docker/compose)                                                         | latest  | Go         | :white_check_mark: | `04:00` |
+|                                                         | [driftwood](https://github.com/trufflesecurity/driftwood)                                                   | latest  | Go         | :white_check_mark: | `04:10` |
+|                                                         | [duck](https://duck.sh)                                                                                     | latest  | N/A        | :white_check_mark: | `04:20` |
+|                                                         | [editorconfig-checker](https://github.com/editorconfig-checker/editorconfig-checker)                        | latest  | Go         | :white_check_mark: | `04:30` |
+|                                                         | [eza](https://github.com/eza-community/eza)                                                                 | latest  | Rust       | :white_check_mark: | `04:40` |
+|                                                         | [fd](https://github.com/sharkdp/fd)                                                                         | latest  | Rust       | :white_check_mark: | `04:50` |
+|                                                         | [ffmpeg](https://ffmpeg.org)                                                                                | latest  | C/C++      |        :x:         | `05:00` |
+|                                                         | [firefox](https://firefox.com)                                                                              | latest  | C/C++      | :white_check_mark: | `05:10` |
+|                                                         | [freeze](https://github.com/charmbracelet/freeze)                                                           | latest  | Go         | :white_check_mark: | `05:20` |
+|                                                         | [fselect](https://github.com/jhspetersson/fselect)                                                          | latest  | Rust       |        :x:         | `05:30` |
+|                                                         | [fzf](https://github.com/junegunn/fzf)                                                                      | latest  | Go         | :white_check_mark: | `05:40` |
+|                                                         | [gh](https://github.com/cli/cli)                                                                            | latest  | Go         | :white_check_mark: | `05:50` |
+|                                                         | [git-cliff](https://github.com/orhun/git-cliff)                                                             | latest  | Rust       | :white_check_mark: | `06:00` |
+|                                                         | [go-binsize-treemap](https://github.com/nikolaydubina/go-binsize-treemap)                                   | latest  | Go         |        :x:         | `06:10` |
+|                                                         | [go-consistent](https://github.com/quasilyte/go-consistent)                                                 | latest  | Go         |        :x:         | `06:20` |
+|                                                         | [go-cover-treemap](https://github.com/nikolaydubina/go-cover-treemap)                                       | latest  | Go         |        :x:         | `06:30` |
+|                                                         | [gocovsh](https://github.com/orlangure/gocovsh)                                                             | latest  | Go         | :white_check_mark: | `06:40` |
+|                                                         | [godoc](https://golang.org/x/tools/cmd/godoc)                                                               | latest  | Go         |        :x:         | `06:50` |
+|                                                         | [golangci-lint](https://github.com/golangci/golangci-lint)                                                  | latest  | Go         | :white_check_mark: | `07:00` |
+|                                                         | [golines](https://github.com/segmentio/golines)                                                             | latest  | Go         | :white_check_mark: | `07:10` |
+|                                                         | [gommit](https://github.com/antham/gommit)                                                                  | latest  | Go         |        :x:         | `07:20` |
+|                                                         | [google-chrome](https://google.com/chrome/)                                                                 | latest  | C/C++      | :white_check_mark: | `07:30` |
+|                                                         | [goplicate](https://github.com/ilaif/goplicate)                                                             | latest  | Go         | :white_check_mark: | `07:40` |
+|                                                         |                                                                                                             |         |            |                    | `07:50` |
+|                                                         | [goreleaser-pro](https://goreleaser.com/pro/)                                                               | latest  | N/A        | :white_check_mark: | `08:00` |
+|                                                         | [goreleaser](https://github.com/goreleaser/goreleaser)                                                      | latest  | Go         | :white_check_mark: | `08:10` |
+|                                                         | [gosec](https://github.com/securego/gosec/v2/cmd/gosec)                                                     | latest  | Go         | :white_check_mark: | `08:20` |
+|                                                         | [gotestsum](https://github.com/gotestyourself/gotestsum)                                                    | latest  | Go         | :white_check_mark: | `08:30` |
+|                                                         | [govulncheck](https://golang.org/x/vuln/cmd/govulncheck)                                                    | latest  | Go         |        :x:         | `08:40` |
+|                                                         | [gum](https://github.com/charmbracelet/gum)                                                                 | latest  | Go         | :white_check_mark: | `08:50` |
+|                                                         | [hadolint](https://github.com/hadolint/hadolint)                                                            | latest  | Haskell    | :white_check_mark: | `09:00` |
+|                                                         | [hcledit](https://github.com/minamijoyo/hcledit)                                                            | latest  | Go         | :white_check_mark: | `09:10` |
+|                                                         | [htop](https://github.com/htop-dev/htop)                                                                    | latest  | C/C++      |        :x:         | `09:20` |
+|                                                         | [hugo-extended](https://github.com/gohugoio/hugo)                                                           | latest  | Cgo        | :white_check_mark: | `09:30` |
+|                                                         | [hugo](https://github.com/gohugoio/hugo)                                                                    | latest  | Go         | :white_check_mark: | `09:40` |
+|                                                         | [iam-policy-json-to-terraform](https://github.com/flosell/iam-policy-json-to-terraform)                     | latest  | Go         |        :x:         | `09:50` |
+|                                                         | [iamlive](https://github.com/iann0036/iamlive)                                                              | latest  | Go         | :white_check_mark: | `10:00` |
+|                                                         | [infracost](https://github.com/infracost/infracost)                                                         | latest  | Go         | :white_check_mark: | `10:10` |
+|                                                         | [jenkins-remoting-runner.jar](https://repo.jenkins-ci.org/artifactory/public/org/jenkins-ci/main/remoting/) | latest  | Java       | :white_check_mark: | `10:20` |
+|                                                         | [jp](https://github.com/jmespath-community/jp)                                                              | latest  | Go         | :white_check_mark: | `10:30` |
+|                                                         | [jq](https://github.com/jqlang/jq)                                                                          | latest  | C/C++      | :white_check_mark: | `10:40` |
+|                                                         | [lefthook](https://github.com/evilmartians/lefthook)                                                        | latest  | Go         | :white_check_mark: | `10:50` |
+|                                                         | [licensei](https://github.com/goph/licensei)                                                                | latest  | Go         | :white_check_mark: | `11:00` |
+|                                                         | [lychee](https://github.com/lycheeverse/lychee/)                                                            | latest  | Rust       | :white_check_mark: | `11:10` |
+|                                                         | [msedge](https://www.microsoft.com/en-us/edge/download?form=MA13FJ)                                         | latest  | C/C++      | :white_check_mark: | `11:20` |
+|                                                         | [ncdu](https://dev.yorhel.nl/ncdu)                                                                          | latest  | Zig        | :white_check_mark: | `11:30` |
+|                                                         | [nfpm](https://github.com/goreleaser/nfpm)                                                                  | latest  | Go         | :white_check_mark: | `11:40` |
+|                                                         | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
+|                                                         | [osquery](https://github.com/osquery/osquery)                                                               | latest  | C/C++      | :white_check_mark: | `12:00` |
+|                                                         | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
+|                                                         | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
+|                                                         | [playwright](https://github.com/microsoft/playwright)                                                       | latest  | TypeScript | :white_check_mark: | `12:30` |
+|                                                         | [poetry](https://github.com/python-poetry/poetry)                                                           | latest  | Python     | :white_check_mark: | `12:40` |
+|                                                         | [pre-commit](https://github.com/pre-commit/pre-commit)                                                      | latest  | Python     | :white_check_mark: | `12:50` |
+|                                                         | [python@3.12](https://github.com/python/cpython)                                                            | v3.12   | C/C++      |        :x:         | `13:00` |
+|                                                         | [reviewdog](https://github.com/reviewdog/reviewdog)                                                         | latest  | Go         |        :x:         | `13:10` |
+|                                                         | [shellcheck](https://github.com/koalaman/shellcheck)                                                        | latest  | Haskell    | :white_check_mark: | `13:20` |
+|                                                         | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
+|                                                         | [smrcptr](https://github.com/nikolaydubina/smrcptr)                                                         | latest  | Go         |        :x:         | `13:40` |
+| ![[sops][sops]][sops-svg]                               | [sops](https://github.com/mozilla/sops)                                                                     | latest  | Go         | :white_check_mark: | `13:50` |
+| ![[syft][syft]][syft-svg]                               | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: | `14:00` |
+|                                                         | [taplo](https://github.com/tamasfe/taplo)                                                                   | latest  | Rust       | :white_check_mark: | `13:10` |
+| ![[tenv][tenv]][tenv-svg]                               | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: | `14:20` |
+| ![[terraform-docs][terraform-docs]][terraform-docs-svg] | [terraform-docs](https://github.com/terraform-docs/terraform-docs)                                          | latest  | Go         | :white_check_mark: | `14:30` |
+|                                                         | [terraform](https://github.com/hashicorp/terraform)                                                         | latest  | Meta       | :white_check_mark: | `14:40` |
+|                                                         | [terraformer](https://github.com/GoogleCloudPlatform/terraformer)                                           | latest  | Go         | :white_check_mark: | `14:50` |
+|                                                         | [terragrunt](https://github.com/gruntwork-io/terragrunt)                                                    | latest  | Meta       | :white_check_mark: | `15:00` |
+|                                                         | [tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws)                               | latest  | Go         | :white_check_mark: | `15:10` |
+|                                                         | [tflint-ruleset-azurerm](https://github.com/terraform-linters/tflint-ruleset-azurerm)                       | latest  | Go         | :white_check_mark: | `15:20` |
+|                                                         | [tflint-ruleset-google](https://github.com/terraform-linters/tflint-ruleset-google)                         | latest  | Go         | :white_check_mark: | `15:30` |
+| ![[tflint][tflint]][tflint-svg]                         | [tflint](https://github.com/terraform-linters/tflint)                                                       | latest  | Go         | :white_check_mark: | `15:40` |
+| ![[tfschema][tfschema]][tfschema-svg]                   | [tfschema](https://github.com/minamijoyo/tfschema)                                                          | latest  | Go         | :white_check_mark: | `15:50` |
+| ![[tomljson][tomljson]][tomljson-svg]                   | [tomljson](https://github.com/pelletier/go-toml/v2/cmd/tomljson)                                            | latest  | Go         | :white_check_mark: | `16:00` |
+| ![[trivy][trivy]][trivy-svg]                            | [trivy](https://github.com/aquasecurity/trivy)                                                              | latest  | Go         | :white_check_mark: | `16:10` |
+| ![[trufflehog][trufflehog]][trufflehog-svg]             | [trufflehog](https://github.com/trufflesecurity/trufflehog)                                                 | latest  | Go         | :white_check_mark: | `16:20` |
+|                                                         | [ttyd](https://github.com/tsl0922/ttyd)                                                                     | latest  | C/C++      |        :x:         | `16:30` |
+|                                                         | [unconvert](https://github.com/mdempsky/unconvert)                                                          | latest  | Go         |        :x:         | `16:40` |
+|                                                         | [vhs](https://github.com/charmbracelet/vhs)                                                                 | latest  | Go         |        :x:         | `16:50` |
+|                                                         | [webp](https://developers.google.com/speed/webp/docs/compiling)                                             | latest  | C/C++      |        :x:         | `17:00` |
+| ![[woke][woke]][woke-svg]                               | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
+| ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
-<!--
-better-bash
-prompt-dark-shell
-ssh-known-hosts
--->
+[sops]: https://github.com/northwood-labs/package-building/actions/workflows/build-sops.yml
+[sops-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-sops.yml/badge.svg
+[syft]: https://github.com/northwood-labs/package-building/actions/workflows/build-syft.yml
+[syft-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-syft.yml/badge.svg
+[tenv]: https://github.com/northwood-labs/package-building/actions/workflows/build-tenv.yml
+[tenv-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tenv.yml/badge.svg
+[terraform-docs]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraform-docs.yml
+[terraform-docs-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraform-docs.yml/badge.svg
+[tflint]: https://github.com/northwood-labs/package-building/actions/workflows/build-tflint.yml
+[tflint-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tflint.yml/badge.svg
+[tfschema]: https://github.com/northwood-labs/package-building/actions/workflows/build-tfschema.yml
+[tfschema-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tfschema.yml/badge.svg
+[tomljson]: https://github.com/northwood-labs/package-building/actions/workflows/build-tomljson.yml
+[tomljson-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tomljson.yml/badge.svg
+[trivy]: https://github.com/northwood-labs/package-building/actions/workflows/build-trivy.yml
+[trivy-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-trivy.yml/badge.svg
+[trufflehog]: https://github.com/northwood-labs/package-building/actions/workflows/build-trufflehog.yml
+[trufflehog-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-trufflehog.yml/badge.svg
+[woke]: https://github.com/northwood-labs/package-building/actions/workflows/build-woke.yml
+[woke-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-woke.yml/badge.svg
+[yamlfmt]: https://github.com/northwood-labs/package-building/actions/workflows/build-yamlfmt.yml
+[yamlfmt-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-yamlfmt.yml/badge.svg
