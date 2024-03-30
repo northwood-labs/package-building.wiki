@@ -73,7 +73,7 @@
 |                                                         | [nfpm](https://github.com/goreleaser/nfpm)                                                                  | latest  | Go         | :white_check_mark: | `11:40` |
 |                                                         | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
 |                                                         | [osquery](https://github.com/osquery/osquery)                                                               | latest  | C/C++      | :white_check_mark: | `12:00` |
-|                                                         | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
+| ![[osv-scanner][osv-scanner]][osv-scanner-svg]          | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
 |                                                         | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
 |                                                         | [playwright](https://github.com/microsoft/playwright)                                                       | latest  | TypeScript | :white_check_mark: | `12:30` |
 |                                                         | [poetry](https://github.com/python-poetry/poetry)                                                           | latest  | Python     | :white_check_mark: | `12:40` |
@@ -81,7 +81,7 @@
 |                                                         | [python@3.12](https://github.com/python/cpython)                                                            | v3.12   | C/C++      |        :x:         | `13:00` |
 |                                                         | [reviewdog](https://github.com/reviewdog/reviewdog)                                                         | latest  | Go         |        :x:         | `13:10` |
 |                                                         | [shellcheck](https://github.com/koalaman/shellcheck)                                                        | latest  | Haskell    | :white_check_mark: | `13:20` |
-|                                                         | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
+| ![[shfmt][shfmt]][shfmt-svg]                            | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
 |                                                         | [smrcptr](https://github.com/nikolaydubina/smrcptr)                                                         | latest  | Go         |        :x:         | `13:40` |
 | ![[sops][sops]][sops-svg]                               | [sops](https://github.com/mozilla/sops)                                                                     | latest  | Go         | :white_check_mark: | `13:50` |
 | ![[syft][syft]][syft-svg]                               | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: | `14:00` |
@@ -106,6 +106,10 @@
 | ![[woke][woke]][woke-svg]                               | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
+[osv-scanner]: https://github.com/northwood-labs/package-building/actions/workflows/build-osv-scanner.yml
+[osv-scanner-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-osv-scanner.yml?style=flat-square&label=osv-scanner&labelColor=171e21
+[shfmt]: https://github.com/northwood-labs/package-building/actions/workflows/build-shfmt.yml
+[shfmt-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-shfmt.yml?style=flat-square&label=shfmt&labelColor=171e21
 [sops]: https://github.com/northwood-labs/package-building/actions/workflows/build-sops.yml
 [sops-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-sops.yml?style=flat-square&label=sops&labelColor=171e21
 [syft]: https://github.com/northwood-labs/package-building/actions/workflows/build-syft.yml
