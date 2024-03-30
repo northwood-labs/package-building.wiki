@@ -107,24 +107,24 @@
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
 [sops]: https://github.com/northwood-labs/package-building/actions/workflows/build-sops.yml
-[sops-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-sops.yml/badge.svg
+[sops-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-sops.yml?style=flat-square&label=sops&labelColor=171e21
 [syft]: https://github.com/northwood-labs/package-building/actions/workflows/build-syft.yml
-[syft-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-syft.yml/badge.svg
+[syft-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-syft.yml?style=flat-square&label=syft&labelColor=171e21
 [tenv]: https://github.com/northwood-labs/package-building/actions/workflows/build-tenv.yml
-[tenv-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tenv.yml/badge.svg
+[tenv-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-tenv.yml?style=flat-square&label=tenv&labelColor=171e21
 [terraform-docs]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraform-docs.yml
-[terraform-docs-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraform-docs.yml/badge.svg
+[terraform-docs-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-terraform-docs.yml?style=flat-square&label=terraform-docs&labelColor=171e21
 [tflint]: https://github.com/northwood-labs/package-building/actions/workflows/build-tflint.yml
-[tflint-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tflint.yml/badge.svg
+[tflint-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-tflint.yml?style=flat-square&label=tflint&labelColor=171e21
 [tfschema]: https://github.com/northwood-labs/package-building/actions/workflows/build-tfschema.yml
-[tfschema-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tfschema.yml/badge.svg
+[tfschema-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-tfschema.yml?style=flat-square&label=tfschema&labelColor=171e21
 [tomljson]: https://github.com/northwood-labs/package-building/actions/workflows/build-tomljson.yml
-[tomljson-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-tomljson.yml/badge.svg
+[tomljson-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-tomljson.yml?style=flat-square&label=tomljson&labelColor=171e21
 [trivy]: https://github.com/northwood-labs/package-building/actions/workflows/build-trivy.yml
-[trivy-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-trivy.yml/badge.svg
+[trivy-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-trivy.yml?style=flat-square&label=trivy&labelColor=171e21
 [trufflehog]: https://github.com/northwood-labs/package-building/actions/workflows/build-trufflehog.yml
-[trufflehog-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-trufflehog.yml/badge.svg
+[trufflehog-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-trufflehog.yml?style=flat-square&label=trufflehog&labelColor=171e21
 [woke]: https://github.com/northwood-labs/package-building/actions/workflows/build-woke.yml
-[woke-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-woke.yml/badge.svg
+[woke-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-woke.yml?style=flat-square&label=woke&labelColor=171e21
 [yamlfmt]: https://github.com/northwood-labs/package-building/actions/workflows/build-yamlfmt.yml
-[yamlfmt-svg]: https://github.com/northwood-labs/package-building/actions/workflows/build-yamlfmt.yml/badge.svg
+[yamlfmt-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-yamlfmt.yml?style=flat-square&label=yamlfmt&labelColor=171e21
