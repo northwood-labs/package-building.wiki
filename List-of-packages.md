@@ -47,7 +47,7 @@
 |   | [gommit](https://github.com/antham/gommit)                                                                  | latest  | Go         |        :x:         | `07:20` |
 |   | [google-chrome](https://google.com/chrome/)                                                                 | latest  | C/C++      | :white_check_mark: | `07:30` |
 |   | [goplicate](https://github.com/ilaif/goplicate)                                                             | latest  | Go         | :white_check_mark: | `07:40` |
-|   | [goplicate](https://github.com/ilaif/goplicate/cmd/goplicate)                                               | latest  | Go         | :white_check_mark: | `07:50` |
+|   |                                                                                                             |         |            |                    | `07:50` |
 |   | [goreleaser-pro](https://goreleaser.com/pro/)                                                               | latest  | N/A        | :white_check_mark: | `08:00` |
 |   | [goreleaser](https://github.com/goreleaser/goreleaser)                                                      | latest  | Go         | :white_check_mark: | `08:10` |
 |   | [gosec](https://github.com/securego/gosec/v2/cmd/gosec)                                                     | latest  | Go         | :white_check_mark: | `08:20` |
