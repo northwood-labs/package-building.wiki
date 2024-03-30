@@ -84,7 +84,7 @@
 |   | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
 |   | [smrcptr](https://github.com/nikolaydubina/smrcptr)                                                         | latest  | Go         |        :x:         | `13:40` |
 |   | [sops](https://github.com/mozilla/sops)                                                                     | latest  | Go         | :white_check_mark: | `13:50` |
-|   | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: | `14:00` |
+| ✓ | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: | `14:00` |
 |   | [taplo](https://github.com/tamasfe/taplo)                                                                   | latest  | Rust       | :white_check_mark: | `13:10` |
 | ✓ | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: | `14:20` |
 | ✓ | [terraform-docs](https://github.com/terraform-docs/terraform-docs)                                          | latest  | Go         | :white_check_mark: | `14:30` |
