@@ -87,14 +87,14 @@
 |   | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: | `14:00` |
 |   | [taplo](https://github.com/tamasfe/taplo)                                                                   | latest  | Rust       | :white_check_mark: | `13:10` |
 | ✓ | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: | `14:20` |
-|   | [terraform-docs](https://github.com/terraform-docs/terraform-docs)                                          | latest  | Go         | :white_check_mark: | `14:30` |
+| ✓ | [terraform-docs](https://github.com/terraform-docs/terraform-docs)                                          | latest  | Go         | :white_check_mark: | `14:30` |
 |   | [terraform](https://github.com/hashicorp/terraform)                                                         | latest  | Meta       | :white_check_mark: | `14:40` |
 |   | [terraformer](https://github.com/GoogleCloudPlatform/terraformer)                                           | latest  | Go         | :white_check_mark: | `14:50` |
 |   | [terragrunt](https://github.com/gruntwork-io/terragrunt)                                                    | latest  | Meta       | :white_check_mark: | `15:00` |
 |   | [tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws)                               | latest  | Go         | :white_check_mark: | `15:10` |
 |   | [tflint-ruleset-azurerm](https://github.com/terraform-linters/tflint-ruleset-azurerm)                       | latest  | Go         | :white_check_mark: | `15:20` |
 |   | [tflint-ruleset-google](https://github.com/terraform-linters/tflint-ruleset-google)                         | latest  | Go         | :white_check_mark: | `15:30` |
-|   | [tflint](https://github.com/terraform-linters/tflint)                                                       | latest  | Go         | :white_check_mark: | `15:40` |
+| ✓ | [tflint](https://github.com/terraform-linters/tflint)                                                       | latest  | Go         | :white_check_mark: | `15:40` |
 |   | [tfschema](https://github.com/minamijoyo/tfschema)                                                          | latest  | Go         | :white_check_mark: | `15:50` |
 |   | [tomljson](https://github.com/pelletier/go-toml/v2/cmd/tomljson)                                            | latest  | Go         | :white_check_mark: | `16:00` |
 |   | [trivy](https://github.com/aquasecurity/trivy)                                                              | latest  | Go         | :white_check_mark: | `16:10` |
