@@ -12,6 +12,29 @@ For packages that already publish builds as GitHub releases, we use [download-as
 
 To do this, we define a new `download.sh` file. This file calls `download-asset` to perform the downloads. The `download.sh` file is executed by GoReleaser as a pre-build step.
 
+## Creating package definition
+
+You'll need a few pieces of information.
+
+* The name of the binary.
+* The `owner/repository` of the GitHub repository.
+* The URL for the project (might be the GitHub URL).
+* The software license for the project.
+* The description of the project (often in the upper-right of the project page).
+* The pattern for the release asset.
+* Determine an appropriate Cron expression for scheduled updates.
+
+From the root of the repository, you can run:
+
+```bash
+go run generate-workflow.go \
+    -t _download-and-package.gotmpl.yml \
+    -p {package} \
+    -r '{owner/repository}' \
+    -c '{cron-expression}' \
+    ;
+```
+
 ## Uploading to repository
 
 TBD
