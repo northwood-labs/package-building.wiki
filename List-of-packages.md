@@ -55,7 +55,7 @@
 |                                                         | [govulncheck](https://golang.org/x/vuln/cmd/govulncheck)                                                    | latest  | Go         |        :x:         | `08:40` |
 |                                                         | [gum](https://github.com/charmbracelet/gum)                                                                 | latest  | Go         | :white_check_mark: | `08:50` |
 |                                                         | [hadolint](https://github.com/hadolint/hadolint)                                                            | latest  | Haskell    | :white_check_mark: | `09:00` |
-|                                                         | [hcledit](https://github.com/minamijoyo/hcledit)                                                            | latest  | Go         | :white_check_mark: | `09:10` |
+| ![[hcledit][hcledit]][hcledit-svg]                      | [hcledit](https://github.com/minamijoyo/hcledit)                                                            | latest  | Go         | :white_check_mark: | `09:10` |
 |                                                         | [htop](https://github.com/htop-dev/htop)                                                                    | latest  | C/C++      |        :x:         | `09:20` |
 |                                                         | [hugo-extended](https://github.com/gohugoio/hugo)                                                           | latest  | Cgo        | :white_check_mark: | `09:30` |
 | ![[hugo][hugo]][hugo-svg]                               | [hugo](https://github.com/gohugoio/hugo)                                                                    | latest  | Go         | :white_check_mark: | `09:40` |
@@ -74,13 +74,13 @@
 |                                                         | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
 |                                                         | [osquery](https://github.com/osquery/osquery)                                                               | latest  | C/C++      | :white_check_mark: | `12:00` |
 | ![[osv-scanner][osv-scanner]][osv-scanner-svg]          | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
-|                                                         | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
+| ![[pandoc][pandoc]][pandoc-svg]                         | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
 |                                                         | [playwright](https://github.com/microsoft/playwright)                                                       | latest  | TypeScript | :white_check_mark: | `12:30` |
 |                                                         | [poetry](https://github.com/python-poetry/poetry)                                                           | latest  | Python     | :white_check_mark: | `12:40` |
 |                                                         | [pre-commit](https://github.com/pre-commit/pre-commit)                                                      | latest  | Python     | :white_check_mark: | `12:50` |
 |                                                         | [python@3.12](https://github.com/python/cpython)                                                            | v3.12   | C/C++      |        :x:         | `13:00` |
 |                                                         | [reviewdog](https://github.com/reviewdog/reviewdog)                                                         | latest  | Go         |        :x:         | `13:10` |
-|                                                         | [shellcheck](https://github.com/koalaman/shellcheck)                                                        | latest  | Haskell    | :white_check_mark: | `13:20` |
+| ![[shellcheck][shellcheck]][shellcheck-svg]             | [shellcheck](https://github.com/koalaman/shellcheck)                                                        | latest  | Haskell    | :white_check_mark: | `13:20` |
 | ![[shfmt][shfmt]][shfmt-svg]                            | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
 |                                                         | [smrcptr](https://github.com/nikolaydubina/smrcptr)                                                         | latest  | Go         |        :x:         | `13:40` |
 | ![[sops][sops]][sops-svg]                               | [sops](https://github.com/mozilla/sops)                                                                     | latest  | Go         | :white_check_mark: | `13:50` |
@@ -106,6 +106,8 @@
 | ![[woke][woke]][woke-svg]                               | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
+[hcledit]: https://github.com/northwood-labs/package-building/actions/workflows/build-hcledit.yml
+[hcledit-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-hcledit.yml?style=flat-square&label=hcledit&labelColor=171e21
 [hugo]: https://github.com/northwood-labs/package-building/actions/workflows/build-hugo.yml
 [hugo-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-hugo.yml?style=flat-square&label=hugo&labelColor=171e21
 [iamlive]: https://github.com/northwood-labs/package-building/actions/workflows/build-iamlive.yml
@@ -122,6 +124,10 @@
 [nfpm-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-nfpm.yml?style=flat-square&label=nfpm&labelColor=171e21
 [osv-scanner]: https://github.com/northwood-labs/package-building/actions/workflows/build-osv-scanner.yml
 [osv-scanner-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-osv-scanner.yml?style=flat-square&label=osv-scanner&labelColor=171e21
+[pandoc]: https://github.com/northwood-labs/package-building/actions/workflows/build-pandoc.yml
+[pandoc-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-pandoc.yml?style=flat-square&label=pandoc&labelColor=171e21
+[shellcheck]: https://github.com/northwood-labs/package-building/actions/workflows/build-shellcheck.yml
+[shellcheck-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-shellcheck.yml?style=flat-square&label=shellcheck&labelColor=171e21
 [shfmt]: https://github.com/northwood-labs/package-building/actions/workflows/build-shfmt.yml
 [shfmt-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-shfmt.yml?style=flat-square&label=shfmt&labelColor=171e21
 [sops]: https://github.com/northwood-labs/package-building/actions/workflows/build-sops.yml
