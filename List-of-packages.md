@@ -65,12 +65,12 @@
 |                                                         | [jenkins-remoting-runner.jar](https://repo.jenkins-ci.org/artifactory/public/org/jenkins-ci/main/remoting/) | latest  | Java       | :white_check_mark: | `10:20` |
 |                                                         | [jp](https://github.com/jmespath-community/jp)                                                              | latest  | Go         | :white_check_mark: | `10:30` |
 |                                                         | [jq](https://github.com/jqlang/jq)                                                                          | latest  | C/C++      | :white_check_mark: | `10:40` |
-|                                                         | [lefthook](https://github.com/evilmartians/lefthook)                                                        | latest  | Go         | :white_check_mark: | `10:50` |
-|                                                         | [licensei](https://github.com/goph/licensei)                                                                | latest  | Go         | :white_check_mark: | `11:00` |
+| ![[lefthook][lefthook]][lefthook-svg]                   | [lefthook](https://github.com/evilmartians/lefthook)                                                        | latest  | Go         | :white_check_mark: | `10:50` |
+| ![[licensei][licensei]][licensei-svg]                   | [licensei](https://github.com/goph/licensei)                                                                | latest  | Go         | :white_check_mark: | `11:00` |
 |                                                         | [lychee](https://github.com/lycheeverse/lychee/)                                                            | latest  | Rust       | :white_check_mark: | `11:10` |
 |                                                         | [msedge](https://www.microsoft.com/en-us/edge/download?form=MA13FJ)                                         | latest  | C/C++      | :white_check_mark: | `11:20` |
 |                                                         | [ncdu](https://dev.yorhel.nl/ncdu)                                                                          | latest  | Zig        | :white_check_mark: | `11:30` |
-|                                                         | [nfpm](https://github.com/goreleaser/nfpm)                                                                  | latest  | Go         | :white_check_mark: | `11:40` |
+| ![[nfpm][nfpm]][nfpm-svg]                               | [nfpm](https://github.com/goreleaser/nfpm)                                                                  | latest  | Go         | :white_check_mark: | `11:40` |
 |                                                         | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
 |                                                         | [osquery](https://github.com/osquery/osquery)                                                               | latest  | C/C++      | :white_check_mark: | `12:00` |
 | ![[osv-scanner][osv-scanner]][osv-scanner-svg]          | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
@@ -106,6 +106,12 @@
 | ![[woke][woke]][woke-svg]                               | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
+[lefthook]: https://github.com/northwood-labs/package-building/actions/workflows/build-lefthook.yml
+[lefthook-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-lefthook.yml?style=flat-square&label=lefthook&labelColor=171e21
+[licensei]: https://github.com/northwood-labs/package-building/actions/workflows/build-licensei.yml
+[licensei-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-licensei.yml?style=flat-square&label=licensei&labelColor=171e21
+[nfpm]: https://github.com/northwood-labs/package-building/actions/workflows/build-nfpm.yml
+[nfpm-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-nfpm.yml?style=flat-square&label=nfpm&labelColor=171e21
 [osv-scanner]: https://github.com/northwood-labs/package-building/actions/workflows/build-osv-scanner.yml
 [osv-scanner-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-osv-scanner.yml?style=flat-square&label=osv-scanner&labelColor=171e21
 [shfmt]: https://github.com/northwood-labs/package-building/actions/workflows/build-shfmt.yml
