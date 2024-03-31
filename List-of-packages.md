@@ -58,12 +58,12 @@
 |                                                         | [hcledit](https://github.com/minamijoyo/hcledit)                                                            | latest  | Go         | :white_check_mark: | `09:10` |
 |                                                         | [htop](https://github.com/htop-dev/htop)                                                                    | latest  | C/C++      |        :x:         | `09:20` |
 |                                                         | [hugo-extended](https://github.com/gohugoio/hugo)                                                           | latest  | Cgo        | :white_check_mark: | `09:30` |
-|                                                         | [hugo](https://github.com/gohugoio/hugo)                                                                    | latest  | Go         | :white_check_mark: | `09:40` |
+| ![[hugo][hugo]][hugo-svg]                               | [hugo](https://github.com/gohugoio/hugo)                                                                    | latest  | Go         | :white_check_mark: | `09:40` |
 |                                                         | [iam-policy-json-to-terraform](https://github.com/flosell/iam-policy-json-to-terraform)                     | latest  | Go         |        :x:         | `09:50` |
-|                                                         | [iamlive](https://github.com/iann0036/iamlive)                                                              | latest  | Go         | :white_check_mark: | `10:00` |
-|                                                         | [infracost](https://github.com/infracost/infracost)                                                         | latest  | Go         | :white_check_mark: | `10:10` |
+| ![[iamlive][iamlive]][iamlive-svg]                      | [iamlive](https://github.com/iann0036/iamlive)                                                              | latest  | Go         | :white_check_mark: | `10:00` |
+| ![[infracost][infracost]][infracost-svg]                | [infracost](https://github.com/infracost/infracost)                                                         | latest  | Go         | :white_check_mark: | `10:10` |
 |                                                         | [jenkins-remoting-runner.jar](https://repo.jenkins-ci.org/artifactory/public/org/jenkins-ci/main/remoting/) | latest  | Java       | :white_check_mark: | `10:20` |
-|                                                         | [jp](https://github.com/jmespath-community/jp)                                                              | latest  | Go         | :white_check_mark: | `10:30` |
+| ![[jp][jp]][jp-svg]                                     | [jp](https://github.com/jmespath-community/jp)                                                              | latest  | Go         | :white_check_mark: | `10:30` |
 |                                                         | [jq](https://github.com/jqlang/jq)                                                                          | latest  | C/C++      | :white_check_mark: | `10:40` |
 | ![[lefthook][lefthook]][lefthook-svg]                   | [lefthook](https://github.com/evilmartians/lefthook)                                                        | latest  | Go         | :white_check_mark: | `10:50` |
 | ![[licensei][licensei]][licensei-svg]                   | [licensei](https://github.com/goph/licensei)                                                                | latest  | Go         | :white_check_mark: | `11:00` |
@@ -106,6 +106,14 @@
 | ![[woke][woke]][woke-svg]                               | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
+[hugo]: https://github.com/northwood-labs/package-building/actions/workflows/build-hugo.yml
+[hugo-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-hugo.yml?style=flat-square&label=hugo&labelColor=171e21
+[iamlive]: https://github.com/northwood-labs/package-building/actions/workflows/build-iamlive.yml
+[iamlive-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-iamlive.yml?style=flat-square&label=iamlive&labelColor=171e21
+[infracost]: https://github.com/northwood-labs/package-building/actions/workflows/build-infracost.yml
+[infracost-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-infracost.yml?style=flat-square&label=infracost&labelColor=171e21
+[jp]: https://github.com/northwood-labs/package-building/actions/workflows/build-jp.yml
+[jp-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-jp.yml?style=flat-square&label=jp&labelColor=171e21
 [lefthook]: https://github.com/northwood-labs/package-building/actions/workflows/build-lefthook.yml
 [lefthook-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-lefthook.yml?style=flat-square&label=lefthook&labelColor=171e21
 [licensei]: https://github.com/northwood-labs/package-building/actions/workflows/build-licensei.yml
