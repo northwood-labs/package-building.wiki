@@ -53,7 +53,8 @@ This leverages [download-asset](https://github.com/northwood-labs/download-asset
 
 * the `owner/repository`
 * the pattern of the GitHub release asset (one for Intel64, one for ARM64)
-* the name of the binary inside of the tarball (or blank if the asset itself is a binary)
+* the name of the binary inside of the tarball (or blank if the asset itself is a binary).
+    * _Usually_, this is just the name of the binary. Not always, though.
 * and the name to give the binary when it is extracted and saved to the file system
 
 > [!NOTE]
