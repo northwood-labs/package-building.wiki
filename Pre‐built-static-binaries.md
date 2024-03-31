@@ -22,7 +22,7 @@ You'll need a few pieces of information.
 * The software license for the project.
 * The description of the project (often in the upper-right of the project page).
 * The pattern for the release asset.
-* Determine an appropriate Cron expression for scheduled updates.
+* Determine an appropriate Cron expression for scheduled updates. See [[ Cron expressions ]] for more information.
 
 From the root of the repository, you can run:
 
@@ -35,6 +35,30 @@ go run generate-workflow.go \
     ;
 ```
 
+This will generate the workflow for _Pre‐built static binaries_. (Other types of builds will probably have different workflow templates.) Needing to make changes is _improbable_.
+
+## Packaging
+
+Take an existing directory inside the `packages/` directory (`tenv` is a good example), duplicate the directory, and rename it to the name of the package from the previous step.
+
+Ideally, I've been able to abstract-away anything that isn't directly relevant to this one package. There are two files you'll need to edit:
+
+### `.goreleaser.yml`
+
+`.goreleaser.yml` contains the information that is related to packaging metadata: the name of the package, its URL, license, description, etc. You identified these in the earlier step; you just need to fill them in.
+
+### `download.sh`
+
+This leverages [download-asset](https://github.com/northwood-labs/download-asset) (which is preinstalled) to perform the downloads and extractions. Here, you'll need to know:
+
+* the `owner/repository`
+* the pattern of the GitHub release asset (one for Intel64, one for ARM64)
+* the name of the binary inside of the tarball (or blank if the asset itself is a binary)
+* and the name to give the binary when it is extracted and saved to the file system
+
+> [!NOTE]
+> Pattern is `{package}_arm64` and `{package}_amd64`. Anything else will require writing custom code.
+
 ## Uploading to repository
 
-TBD
+This automatically handled by the workflow.
