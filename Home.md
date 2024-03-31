@@ -15,7 +15,7 @@ Once we have that version, we check the packaging cache to see if there is a mat
 
 ### Building the package
 
-The short version is that we use [GoReleaser Pro](https://goreleaser.com/pro), [download-asset](https://github.com/northwood-labs/download-asset), and some shell scripts to build/download software for _Linux-on-Intel64_ and _Linux-on-ARM64_, then package them as `.rpm` (e.g., RedHat, Fedora, Amazon Linux), `.deb` (e.g., Debian, Ubuntu), and `.apk` (Alpine Linux).
+The short version is that we use [GoReleaser Pro](https://goreleaser.com/pro), [download-asset](https://github.com/northwood-labs/download-asset), and some shell scripts to build/download software for _Linux-on-64bit-Intel_ and _Linux-on-64bit-ARM_, then package them as `.rpm` (e.g., RedHat, Fedora, Amazon Linux), `.deb` (e.g., Debian, Ubuntu), and `.apk` (Alpine Linux).
 
 Some software comes pre-built. Other software requires compilation. Some is sensitive to the versions of other libraries on the system, and others are not. Those instructions are in the sidebar to the right.
 
