@@ -19,6 +19,9 @@ Only non-end-of-life OS releases are considered (e.g., CentOS Linux is dead). We
 
 ### Possibly in the future
 
+> [!NOTE]
+> These are only important for packages compiled from source that are sensitive to which versions of shared C libraries are installed on the current system. Many of the packages we're providing are written in Go or Rust, and will run on any Linux without modification.
+
 * [AlmaLinux](https://hub.docker.com/_/almalinux) (binary compat with RHEL)
 * [Debian](https://hub.docker.com/_/debian)
 * [Fedora](https://hub.docker.com/_/fedora)
