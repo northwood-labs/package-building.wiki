@@ -48,13 +48,13 @@
 |                                                         | [google-chrome](https://google.com/chrome/)                                                                 | latest  | C/C++      | :white_check_mark: | `07:30` |
 |                                                         | [goplicate](https://github.com/ilaif/goplicate)                                                             | latest  | Go         | :white_check_mark: | `07:40` |
 |                                                         |                                                                                                             |         |            |                    | `07:50` |
-|                                                         | [goreleaser-pro](https://goreleaser.com/pro/)                                                               | latest  | N/A        | :white_check_mark: | `08:00` |
-|                                                         | [goreleaser](https://github.com/goreleaser/goreleaser)                                                      | latest  | Go         | :white_check_mark: | `08:10` |
-|                                                         | [gosec](https://github.com/securego/gosec/v2/cmd/gosec)                                                     | latest  | Go         | :white_check_mark: | `08:20` |
-|                                                         | [gotestsum](https://github.com/gotestyourself/gotestsum)                                                    | latest  | Go         | :white_check_mark: | `08:30` |
-|                                                         | [govulncheck](https://golang.org/x/vuln/cmd/govulncheck)                                                    | latest  | Go         |        :x:         | `08:40` |
-|                                                         | [gum](https://github.com/charmbracelet/gum)                                                                 | latest  | Go         | :white_check_mark: | `08:50` |
-|                                                         | [hadolint](https://github.com/hadolint/hadolint)                                                            | latest  | Haskell    | :white_check_mark: | `09:00` |
+| ![[goreleaser-pro][goreleaser-pro]][goreleaser-pro-svg] | [goreleaser-pro](https://goreleaser.com/pro/)                                                               | latest  | N/A        | :white_check_mark: | `08:00` |
+| ![[goreleaser][goreleaser]][goreleaser-svg]             | [goreleaser](https://github.com/goreleaser/goreleaser)                                                      | latest  | Go         | :white_check_mark: | `08:10` |
+| ![[gosec][gosec]][gosec-svg]                            | [gosec](https://github.com/securego/gosec/v2/cmd/gosec)                                                     | latest  | Go         | :white_check_mark: | `08:20` |
+| ![[gotestsum][gotestsum]][gotestsum-svg]                | [gotestsum](https://github.com/gotestyourself/gotestsum)                                                    | latest  | Go         | :white_check_mark: | `08:30` |
+|                                                         | [govulncheck](https://github.com/golang/vuln)                                                               | latest  | Go         |        :x:         | `08:40` |
+| ![[gum][gum]][gum-svg]                                  | [gum](https://github.com/charmbracelet/gum)                                                                 | latest  | Go         | :white_check_mark: | `08:50` |
+| ![[hadolint][hadolint]][hadolint-svg]                   | [hadolint](https://github.com/hadolint/hadolint)                                                            | latest  | Haskell    | :white_check_mark: | `09:00` |
 | ![[hcledit][hcledit]][hcledit-svg]                      | [hcledit](https://github.com/minamijoyo/hcledit)                                                            | latest  | Go         | :white_check_mark: | `09:10` |
 |                                                         | [htop](https://github.com/htop-dev/htop)                                                                    | latest  | C/C++      |        :x:         | `09:20` |
 |                                                         | [hugo-extended](https://github.com/gohugoio/hugo)                                                           | latest  | Cgo        | :white_check_mark: | `09:30` |
@@ -80,10 +80,12 @@
 |                                                         | [pre-commit](https://github.com/pre-commit/pre-commit)                                                      | latest  | Python     | :white_check_mark: | `12:50` |
 |                                                         | [python@3.12](https://github.com/python/cpython)                                                            | v3.12   | C/C++      |        :x:         | `13:00` |
 |                                                         | [reviewdog](https://github.com/reviewdog/reviewdog)                                                         | latest  | Go         |        :x:         | `13:10` |
+|                                                         | [semantic-release](https://github.com/go-semantic-release/semantic-release)                                 | latest  | Go         | :white_check_mark: |         |
 | ![[shellcheck][shellcheck]][shellcheck-svg]             | [shellcheck](https://github.com/koalaman/shellcheck)                                                        | latest  | Haskell    | :white_check_mark: | `13:20` |
 | ![[shfmt][shfmt]][shfmt-svg]                            | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
 |                                                         | [smrcptr](https://github.com/nikolaydubina/smrcptr)                                                         | latest  | Go         |        :x:         | `13:40` |
 | ![[sops][sops]][sops-svg]                               | [sops](https://github.com/mozilla/sops)                                                                     | latest  | Go         | :white_check_mark: | `13:50` |
+|                                                         | [svu](https://github.com/caarlos0/svu)                                                                      | latest  | Go         | :white_check_mark: |         |
 | ![[syft][syft]][syft-svg]                               | [syft](https://github.com/anchore/syft)                                                                     | latest  | Go         | :white_check_mark: | `14:00` |
 |                                                         | [taplo](https://github.com/tamasfe/taplo)                                                                   | latest  | Rust       |        :x:         | `13:10` |
 | ![[tenv][tenv]][tenv-svg]                               | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: | `14:20` |
@@ -106,6 +108,18 @@
 | ![[woke][woke]][woke-svg]                               | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
+[goreleaser-pro]: https://github.com/northwood-labs/package-building/actions/workflows/build-goreleaser-pro.yml
+[goreleaser-pro-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-goreleaser-pro.yml?style=flat-square&label=goreleaser-pro&labelColor=171e21
+[goreleaser]: https://github.com/northwood-labs/package-building/actions/workflows/build-goreleaser.yml
+[goreleaser-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-goreleaser.yml?style=flat-square&label=goreleaser&labelColor=171e21
+[gosec]: https://github.com/northwood-labs/package-building/actions/workflows/build-gosec.yml
+[gosec-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gosec.yml?style=flat-square&label=gosec&labelColor=171e21
+[gotestsum]: https://github.com/northwood-labs/package-building/actions/workflows/build-gotestsum.yml
+[gotestsum-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gotestsum.yml?style=flat-square&label=gotestsum&labelColor=171e21
+[gum]: https://github.com/northwood-labs/package-building/actions/workflows/build-gum.yml
+[gum-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gum.yml?style=flat-square&label=gum&labelColor=171e21
+[hadolint]: https://github.com/northwood-labs/package-building/actions/workflows/build-hadolint.yml
+[hadolint-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-hadolint.yml?style=flat-square&label=hadolint&labelColor=171e21
 [hcledit]: https://github.com/northwood-labs/package-building/actions/workflows/build-hcledit.yml
 [hcledit-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-hcledit.yml?style=flat-square&label=hcledit&labelColor=171e21
 [hugo]: https://github.com/northwood-labs/package-building/actions/workflows/build-hugo.yml
