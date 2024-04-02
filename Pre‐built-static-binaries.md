@@ -91,6 +91,22 @@ If there are separate binaries for different flavors of the Linux C standard lib
 * `{package}_musl_amd64`
 * `{package}_musl_arm64`
 
+## Building for `glibc` OR `musl`
+
+In some cases, there are reasons to only build one or the other. For example, Alpine Linux's repositories tend to be more progressive and include modern packages than Ubuntu/Debian or Red Hat/CentOS. For this reason, it might make sense to skip packaging.
+
+For packages with separate binaries for `glibc` and `musl`, you can use:
+
+* `_builds_glibc.yml`
+* `_nfpms_glibc.yml`
+
+…or…
+
+* `_builds_musl.yml`
+* `_nfpms_musl.yml`
+
+…to build packages for one or the other, but not both.
+
 ## Uploading to repository
 
 This automatically handled by the workflow.
