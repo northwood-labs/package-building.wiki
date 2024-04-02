@@ -1,1 +1,0 @@
-Building Haskell binaries
