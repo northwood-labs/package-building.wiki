@@ -47,6 +47,24 @@ Ideally, I've been able to abstract-away anything that isn't directly relevant t
 
 `.goreleaser.yml` contains the information that is related to packaging metadata: the name of the package, its URL, license, description, etc. You identified these in the earlier step; you just need to fill them in.
 
+#### One binary per CPU architecture (2 binaries)
+
+If there is one binary for all flavors of the Linux C standard library (usually Go), then your `.goreleaser.yml` file should reference:
+
+* `_builds.yml`
+* `_nfpms.yml`
+
+This will create an `.rpm`, `.deb`, and `.apk` package for `x86_64`/`amd64`, then a second set of packages for `aarch64`/`arm64`.
+
+#### Two binaries per CPU architecture (4 binaries)
+
+If there are separate binaries for different flavors of the Linux C standard library (usually Rust), then your `.goreleaser.yml` file should reference:
+
+* `_builds_glibc_musl.yml`
+* `_nfpms_glibc_musl.yml`
+
+This will create an `.rpm` and `.deb` package for `glibc` on `x86_64`/`amd64`, then a second set of packages for `glibc` on `aarch64`/`arm64`. Then it will create an `.apk` for `musl` on `x86_64`/`amd64` and `musl` on `aarch64`/`arm64`.
+
 ### `download.sh`
 
 This leverages [download-asset](https://github.com/northwood-labs/download-asset) (which is preinstalled) to perform the downloads and extractions. Here, you'll need to know:
@@ -57,8 +75,21 @@ This leverages [download-asset](https://github.com/northwood-labs/download-asset
     * _Usually_, this is just the name of the binary. Not always, though.
 * and the name to give the binary when it is extracted and saved to the file system
 
-> [!NOTE]
-> Pattern is `{package}_arm64` and `{package}_amd64`. Anything else will require writing custom code.
+#### One binary per CPU architecture (2 binaries)
+
+If there is one binary for all flavors of the Linux C standard library (usually Go), then your `download.sh` file should save the binaries to:
+
+* `{package}_amd64`
+* `{package}_arm64`
+
+#### Two binaries per CPU architecture (4 binaries)
+
+If there are separate binaries for different flavors of the Linux C standard library (usually Rust), then your `.goreleaser.yml` file should reference:
+
+* `{package}_glibc_amd64`
+* `{package}_glibc_arm64`
+* `{package}_musl_amd64`
+* `{package}_musl_arm64`
 
 ## Uploading to repository
 
