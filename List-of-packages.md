@@ -1,11 +1,11 @@
 | ✓                                                                         | Package                                                                                                     | Version | Toolchain  |    Has Release?    | Runs    |
 |---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|---------|------------|:------------------:|---------|
 |                                                                           | [1password-cli](https://developer.1password.com/docs/cli)                                                   | latest  | N/A        | :white_check_mark: | `00:00` |
-|                                                                           | [actionlint](https://github.com/rhysd/actionlint)                                                           | latest  | Go         | :white_check_mark: | `00:10` |
+| ![[actionlint][actionlint]][actionlint-svg]                               | [actionlint](https://github.com/rhysd/actionlint)                                                           | latest  | Go         | :white_check_mark: | `00:10` |
 |                                                                           | [amazon-cloudwatch-agent](https://github.com/aws/amazon-cloudwatch-agent)                                   | latest  | Go         |        :x:         | `00:20` |
 |                                                                           | [amazon-ssm-agent](https://github.com/aws/amazon-ssm-agent)                                                 | latest  | Go         |        :x:         | `00:30` |
 |                                                                           | [aws-session-manager-plugin](https://github.com/aws/session-manager-plugin)                                 | latest  | Go         |        :x:         | `00:40` |
-|                                                                           | [aws-vault](https://github.com/99designs/aws-vault)                                                         | latest  | Go         | :white_check_mark: | `00:50` |
+| ![[aws-vault][aws-vault]][aws-vault-svg]                                  | [aws-vault](https://github.com/99designs/aws-vault)                                                         | latest  | Go         | :white_check_mark: | `00:50` |
 |                                                                           | [awscli](https://github.com/aws/aws-cli)                                                                    | latest  | Python     | :white_check_mark: | `01:00` |
 |                                                                           | [bash@5.2](https://www.gnu.org/software/bash/)                                                              | v5.2    | C/C++      |        :x:         | `01:10` |
 |                                                                           | [bat](https://github.com/sharkdp/bat)                                                                       | latest  | Rust       | :white_check_mark: | `01:20` |
@@ -14,19 +14,19 @@
 |                                                                           | [btop](https://github.com/aristocratos/btop)                                                                | latest  | C/C++      |        :x:         | `01:50` |
 |                                                                           | [cfn-lint](https://github.com/aws-cloudformation/cfn-lint)                                                  | latest  | Python     |        :x:         | `02:00` |
 |                                                                           | [chag](https://github.com/mtdowling/chag)                                                                   | latest  | Bash       |        :x:         | `02:10` |
-|                                                                           | [chamber](https://github.com/segmentio/chamber)                                                             | latest  | Go         | :white_check_mark: | `02:20` |
+| ![[chamber][chamber]][chamber-svg]                                        | [chamber](https://github.com/segmentio/chamber)                                                             | latest  | Go         | :white_check_mark: | `02:20` |
 |                                                                           | [chromium](https://www.chromium.org/Home/)                                                                  | latest  | C/C++      | :white_check_mark: | `02:30` |
-|                                                                           | [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke)                                                    | latest  | Go         | :white_check_mark: | `02:40` |
+| ![[cloud-nuke][cloud-nuke]][cloud-nuke-svg]                               | [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke)                                                    | latest  | Go         | :white_check_mark: | `02:40` |
 |                                                                           | [cmark-gfm](https://github.com/github/cmark-gfm)                                                            | latest  | C/C++      |        :x:         | `02:50` |
+|                                                                           | [container-canary](https://github.com/nvidia/container-canary)                                              | latest  | Go         |        :x:         | `04:20` |
 |                                                                           | [container-diff](https://github.com/GoogleContainerTools/container-diff)                                    | latest  | Go         |        :x:         | `03:00` |
-|                                                                           | [cosign](https://github.com/sigstore/cosign)                                                                | latest  | Go         | :white_check_mark: | `03:10` |
+| ![[cosign][cosign]][cosign-svg]                                           | [cosign](https://github.com/sigstore/cosign)                                                                | latest  | Go         | :white_check_mark: | `03:10` |
 |                                                                           | [crane](https://github.com/google/go-containerregistry)                                                     | latest  | Go         |        :x:         | `03:20` |
-|                                                                           | [direnv](https://github.com/direnv/direnv)                                                                  | latest  | Go         | :white_check_mark: | `03:30` |
-|                                                                           | [dive](https://github.com/wagoodman/dive)                                                                   | latest  | Go         | :white_check_mark: | `03:40` |
+| ![[direnv][direnv]][direnv-svg]                                           | [direnv](https://github.com/direnv/direnv)                                                                  | latest  | Go         | :white_check_mark: | `03:30` |
+| ![[dive][dive]][dive-svg]                                                 | [dive](https://github.com/wagoodman/dive)                                                                   | latest  | Go         | :white_check_mark: | `03:40` |
 |                                                                           | [docker-buildx](https://github.com/docker/buildx)                                                           | latest  | Go         | :white_check_mark: | `03:50` |
 |                                                                           | [docker-compose](https://github.com/docker/compose)                                                         | latest  | Go         | :white_check_mark: | `04:00` |
-|                                                                           | [driftwood](https://github.com/trufflesecurity/driftwood)                                                   | latest  | Go         | :white_check_mark: | `04:10` |
-|                                                                           |                                                                                                             |         |            |                    | `04:20` |
+| ![[driftwood][driftwood]][driftwood-svg]                                  | [driftwood](https://github.com/trufflesecurity/driftwood)                                                   | latest  | Go         | :white_check_mark: | `04:10` |
 | ![[editorconfig-checker][editorconfig-checker]][editorconfig-checker-svg] | [editorconfig-checker](https://github.com/editorconfig-checker/editorconfig-checker)                        | latest  | Go         | :white_check_mark: | `04:30` |
 | ![[eza][eza]][eza-svg]                                                    | [eza](https://github.com/eza-community/eza)                                                                 | latest  | Rust       | :white_check_mark: | `04:40` |
 | ![[fd][fd]][fd-svg]                                                       | [fd](https://github.com/sharkdp/fd)                                                                         | latest  | Rust       | :white_check_mark: | `04:50` |
@@ -108,6 +108,22 @@
 | ![[woke][woke]][woke-svg]                                                 | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                                        | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
+[actionlint]: https://github.com/northwood-labs/package-building/actions/workflows/build-actionlint.yml
+[actionlint-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-actionlint.yml?style=flat-square&label=actionlint&labelColor=171e21
+[aws-vault]: https://github.com/northwood-labs/package-building/actions/workflows/build-aws-vault.yml
+[aws-vault-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-aws-vault.yml?style=flat-square&label=aws-vault&labelColor=171e21
+[chamber]: https://github.com/northwood-labs/package-building/actions/workflows/build-chamber.yml
+[chamber-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-chamber.yml?style=flat-square&label=chamber&labelColor=171e21
+[cloud-nuke]: https://github.com/northwood-labs/package-building/actions/workflows/build-cloud-nuke.yml
+[cloud-nuke-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-cloud-nuke.yml?style=flat-square&label=cloud-nuke&labelColor=171e21
+[cosign]: https://github.com/northwood-labs/package-building/actions/workflows/build-cosign.yml
+[cosign-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-cosign.yml?style=flat-square&label=cosign&labelColor=171e21
+[direnv]: https://github.com/northwood-labs/package-building/actions/workflows/build-direnv.yml
+[direnv-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-direnv.yml?style=flat-square&label=direnv&labelColor=171e21
+[dive]: https://github.com/northwood-labs/package-building/actions/workflows/build-dive.yml
+[dive-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-dive.yml?style=flat-square&label=dive&labelColor=171e21
+[driftwood]: https://github.com/northwood-labs/package-building/actions/workflows/build-driftwood.yml
+[driftwood-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-driftwood.yml?style=flat-square&label=driftwood&labelColor=171e21
 [editorconfig-checker]: https://github.com/northwood-labs/package-building/actions/workflows/build-editorconfig-checker.yml
 [editorconfig-checker-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-editorconfig-checker.yml?style=flat-square&label=editorconfig-checker&labelColor=171e21
 [eza]: https://github.com/northwood-labs/package-building/actions/workflows/build-eza.yml
