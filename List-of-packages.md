@@ -35,21 +35,21 @@
 |                                                         | [freeze](https://github.com/charmbracelet/freeze)                                                           | latest  | Go         | :white_check_mark: | `05:20` |
 |                                                         | [fselect](https://github.com/jhspetersson/fselect)                                                          | latest  | Rust       |        :x:         | `05:30` |
 |                                                         | [fzf](https://github.com/junegunn/fzf)                                                                      | latest  | Go         | :white_check_mark: | `05:40` |
-|                                                         | [gh](https://github.com/cli/cli)                                                                            | latest  | Go         | :white_check_mark: | `05:50` |
-|                                                         | [git-cliff](https://github.com/orhun/git-cliff)                                                             | latest  | Rust       | :white_check_mark: | `06:00` |
+| ![[gh][gh]][gh-svg]                                     | [gh](https://github.com/cli/cli)                                                                            | latest  | Go         | :white_check_mark: | `05:50` |
+| ![[git-cliff][git-cliff]][git-cliff-svg]                | [git-cliff](https://github.com/orhun/git-cliff)                                                             | latest  | Rust       | :white_check_mark: | `06:00` |
 |                                                         | [go-binsize-treemap](https://github.com/nikolaydubina/go-binsize-treemap)                                   | latest  | Go         |        :x:         | `06:10` |
 |                                                         | [go-consistent](https://github.com/quasilyte/go-consistent)                                                 | latest  | Go         |        :x:         | `06:20` |
 |                                                         | [go-cover-treemap](https://github.com/nikolaydubina/go-cover-treemap)                                       | latest  | Go         |        :x:         | `06:30` |
-|                                                         | [gocovsh](https://github.com/orlangure/gocovsh)                                                             | latest  | Go         | :white_check_mark: | `06:40` |
+| ![[gocovsh][gocovsh]][gocovsh-svg]                      | [gocovsh](https://github.com/orlangure/gocovsh)                                                             | latest  | Go         | :white_check_mark: | `06:40` |
 |                                                         | [godoc](https://golang.org/x/tools/cmd/godoc)                                                               | latest  | Go         |        :x:         | `06:50` |
-|                                                         | [golangci-lint](https://github.com/golangci/golangci-lint)                                                  | latest  | Go         | :white_check_mark: | `07:00` |
-|                                                         | [golines](https://github.com/segmentio/golines)                                                             | latest  | Go         | :white_check_mark: | `07:10` |
+| ![[golangci-lint][golangci-lint]][golangci-lint-svg]    | [golangci-lint](https://github.com/golangci/golangci-lint)                                                  | latest  | Go         | :white_check_mark: | `07:00` |
+| ![[golines][golines]][golines-svg]                      | [golines](https://github.com/segmentio/golines)                                                             | latest  | Go         | :white_check_mark: | `07:10` |
 |                                                         | [gommit](https://github.com/antham/gommit)                                                                  | latest  | Go         |        :x:         | `07:20` |
 |                                                         | [google-chrome](https://google.com/chrome/)                                                                 | latest  | C/C++      | :white_check_mark: | `07:30` |
-|                                                         | [goplicate](https://github.com/ilaif/goplicate)                                                             | latest  | Go         | :white_check_mark: | `07:40` |
+| ![[goplicate][goplicate]][goplicate-svg]                | [goplicate](https://github.com/ilaif/goplicate)                                                             | latest  | Go         | :white_check_mark: | `07:40` |
 |                                                         |                                                                                                             |         |            |                    | `07:50` |
 | ![[goreleaser-pro][goreleaser-pro]][goreleaser-pro-svg] | [goreleaser-pro](https://goreleaser.com/pro/)                                                               | latest  | N/A        | :white_check_mark: | `08:00` |
-| ![[goreleaser][goreleaser]][goreleaser-svg]             | [goreleaser](https://github.com/goreleaser/goreleaser)                                                      | latest  | Go         | :white_check_mark: | `08:10` |
+| ![[goreleaser][goreleaser]][goreleaser-svg]             | [goreleaser](https://goreleaser.com)                                                                        | latest  | Go         | :white_check_mark: | `08:10` |
 | ![[gosec][gosec]][gosec-svg]                            | [gosec](https://github.com/securego/gosec/v2/cmd/gosec)                                                     | latest  | Go         | :white_check_mark: | `08:20` |
 | ![[gotestsum][gotestsum]][gotestsum-svg]                | [gotestsum](https://github.com/gotestyourself/gotestsum)                                                    | latest  | Go         | :white_check_mark: | `08:30` |
 |                                                         | [govulncheck](https://github.com/golang/vuln)                                                               | latest  | Go         |        :x:         | `08:40` |
@@ -108,6 +108,18 @@
 | ![[woke][woke]][woke-svg]                               | [woke](https://github.com/get-woke/woke)                                                                    | latest  | Go         | :white_check_mark: | `17:10` |
 | ![[yamlfmt][yamlfmt]][yamlfmt-svg]                      | [yamlfmt](https://github.com/google/yamlfmt)                                                                | latest  | Go         | :white_check_mark: | `17:20` |
 
+[gh]: https://github.com/northwood-labs/package-building/actions/workflows/build-gh.yml
+[gh-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gh.yml?style=flat-square&label=gh&labelColor=171e21
+[git-cliff]: https://github.com/northwood-labs/package-building/actions/workflows/build-git-cliff.yml
+[git-cliff-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-git-cliff.yml?style=flat-square&label=git-cliff&labelColor=171e21
+[gocovsh]: https://github.com/northwood-labs/package-building/actions/workflows/build-gocovsh.yml
+[gocovsh-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gocovsh.yml?style=flat-square&label=gocovsh&labelColor=171e21
+[golangci-lint]: https://github.com/northwood-labs/package-building/actions/workflows/build-golangci-lint.yml
+[golangci-lint-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-golangci-lint.yml?style=flat-square&label=golangci-lint&labelColor=171e21
+[golines]: https://github.com/northwood-labs/package-building/actions/workflows/build-golines.yml
+[golines-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-golines.yml?style=flat-square&label=golines&labelColor=171e21
+[goplicate]: https://github.com/northwood-labs/package-building/actions/workflows/build-goplicate.yml
+[goplicate-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-goplicate.yml?style=flat-square&label=goplicate&labelColor=171e21
 [goreleaser-pro]: https://github.com/northwood-labs/package-building/actions/workflows/build-goreleaser-pro.yml
 [goreleaser-pro-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-goreleaser-pro.yml?style=flat-square&label=goreleaser-pro&labelColor=171e21
 [goreleaser]: https://github.com/northwood-labs/package-building/actions/workflows/build-goreleaser.yml
