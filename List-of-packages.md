@@ -81,7 +81,7 @@
 |                                                                           | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
 |                                                                           | [osquery](https://github.com/osquery/osquery)                                                               | latest  | C/C++      | :white_check_mark: | `12:00` |
 | ![[osv-scanner][osv-scanner]][osv-scanner-svg]                            | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
-| ![[pandoc][pandoc]][pandoc-svg]                                           | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
+| ![[pandoc3][pandoc3]][pandoc3-svg]                                        | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
 |                                                                           | [playwright](https://github.com/microsoft/playwright)                                                       | latest  | TypeScript | :white_check_mark: | `12:30` |
 |                                                                           | [poetry](https://github.com/python-poetry/poetry)                                                           | latest  | Python     | :white_check_mark: | `12:40` |
 |                                                                           | [pre-commit](https://github.com/pre-commit/pre-commit)                                                      | latest  | Python     | :white_check_mark: | `12:50` |
@@ -186,8 +186,8 @@
 [nfpm-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-nfpm.yml?style=flat-square&label=nfpm&labelColor=171e21
 [osv-scanner]: https://github.com/northwood-labs/package-building/actions/workflows/build-osv-scanner.yml
 [osv-scanner-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-osv-scanner.yml?style=flat-square&label=osv-scanner&labelColor=171e21
-[pandoc]: https://github.com/northwood-labs/package-building/actions/workflows/build-pandoc.yml
-[pandoc-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-pandoc.yml?style=flat-square&label=pandoc&labelColor=171e21
+[pandoc3]: https://github.com/northwood-labs/package-building/actions/workflows/build-pandoc3.yml
+[pandoc3-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-pandoc3.yml?style=flat-square&label=pandoc3&labelColor=171e21
 [shellcheck]: https://github.com/northwood-labs/package-building/actions/workflows/build-shellcheck.yml
 [shellcheck-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-shellcheck.yml?style=flat-square&label=shellcheck&labelColor=171e21
 [shfmt]: https://github.com/northwood-labs/package-building/actions/workflows/build-shfmt.yml
