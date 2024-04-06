@@ -38,10 +38,10 @@
 | ![[freeze][freeze]][freeze-svg]                                           | [freeze](https://github.com/charmbracelet/freeze)                                                           | latest  | Go         | :white_check_mark: | `05:20` |
 |                                                                           | [fselect](https://github.com/jhspetersson/fselect)                                                          | latest  | Rust       |        :x:         | `05:30` |
 | ![[fzf][fzf]][fzf-svg]                                                    | [fzf](https://github.com/junegunn/fzf)                                                                      | latest  | Go         | :white_check_mark: | `05:40` |
-|                                                                           | [gama](https://github.com/termkit/gama)                                                                     | latest  | Go         | :white_check_mark: | `15:10` |
+| ![[gama][gama]][gama-svg]                                                 | [gama](https://github.com/termkit/gama)                                                                     | latest  | Go         | :white_check_mark: | `15:10` |
 | ![[gh][gh]][gh-svg]                                                       | [gh](https://github.com/cli/cli)                                                                            | latest  | Go         | :white_check_mark: | `05:50` |
 | ![[git-cliff][git-cliff]][git-cliff-svg]                                  | [git-cliff](https://github.com/orhun/git-cliff)                                                             | latest  | Rust       | :white_check_mark: | `06:00` |
-|                                                                           | [glow](https://github.com/charmbracelet/glow)                                                               | latest  | Go         | :white_check_mark: | `15:20` |
+| ![[glow][glow]][glow-svg]                                                 | [glow](https://github.com/charmbracelet/glow)                                                               | latest  | Go         | :white_check_mark: | `15:20` |
 |                                                                           | [go-binsize-treemap](https://github.com/nikolaydubina/go-binsize-treemap)                                   | latest  | Go         |        :x:         | `06:10` |
 |                                                                           | [go-consistent](https://github.com/quasilyte/go-consistent)                                                 | latest  | Go         |        :x:         | `06:20` |
 |                                                                           | [go-cover-treemap](https://github.com/nikolaydubina/go-cover-treemap)                                       | latest  | Go         |        :x:         | `06:30` |
@@ -69,10 +69,10 @@
 |                                                                           | [jenkins-remoting-runner.jar](https://repo.jenkins-ci.org/artifactory/public/org/jenkins-ci/main/remoting/) | latest  | Java       | :white_check_mark: | `10:20` |
 |                                                                           | [jnv](https://github.com/ynqa/jnv)                                                                          | latest  | Rust       |        :x:         | `15:30` |
 | ![[jp][jp]][jp-svg]                                                       | [jp](https://github.com/jmespath-community/jp)                                                              | latest  | Go         | :white_check_mark: | `10:30` |
-|                                                                           | [jq](https://github.com/jqlang/jq)                                                                          | latest  | C/C++      | :white_check_mark: | `10:40` |
+| ![[jq][jq]][jq-svg]                                                       | [jq](https://github.com/jqlang/jq)                                                                          | latest  | C/C++      | :white_check_mark: | `10:40` |
 | ![[lefthook][lefthook]][lefthook-svg]                                     | [lefthook](https://github.com/evilmartians/lefthook)                                                        | latest  | Go         | :white_check_mark: | `10:50` |
 | ![[licensei][licensei]][licensei-svg]                                     | [licensei](https://github.com/goph/licensei)                                                                | latest  | Go         | :white_check_mark: | `11:00` |
-|                                                                           | [lychee](https://github.com/lycheeverse/lychee/)                                                            | latest  | Rust       | :white_check_mark: | `11:10` |
+| ![[lychee][lychee]][lychee-svg]                                           | [lychee](https://github.com/lycheeverse/lychee/)                                                            | latest  | Rust       | :white_check_mark: | `11:10` |
 |                                                                           | [meteor](https://github.com/stefanlogue/meteor)                                                             | latest  | Go         | :white_check_mark: |         |
 |                                                                           | [msedge](https://www.microsoft.com/en-us/edge/download?form=MA13FJ)                                         | latest  | C/C++      | :white_check_mark: | `11:20` |
 |                                                                           | [ncdu](https://dev.yorhel.nl/ncdu)                                                                          | latest  | Zig        | :white_check_mark: | `11:30` |
@@ -140,10 +140,14 @@
 [freeze-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-freeze.yml?style=flat-square&label=freeze&labelColor=171e21
 [fzf]: https://github.com/northwood-labs/package-building/actions/workflows/build-fzf.yml
 [fzf-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-fzf.yml?style=flat-square&label=fzf&labelColor=171e21
+[gama]: https://github.com/northwood-labs/package-building/actions/workflows/build-gama.yml
+[gama-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gama.yml?style=flat-square&label=gama&labelColor=171e21
 [gh]: https://github.com/northwood-labs/package-building/actions/workflows/build-gh.yml
 [gh-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gh.yml?style=flat-square&label=gh&labelColor=171e21
 [git-cliff]: https://github.com/northwood-labs/package-building/actions/workflows/build-git-cliff.yml
 [git-cliff-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-git-cliff.yml?style=flat-square&label=git-cliff&labelColor=171e21
+[glow]: https://github.com/northwood-labs/package-building/actions/workflows/build-glow.yml
+[glow-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-glow.yml?style=flat-square&label=glow&labelColor=171e21
 [gocovsh]: https://github.com/northwood-labs/package-building/actions/workflows/build-gocovsh.yml
 [gocovsh-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-gocovsh.yml?style=flat-square&label=gocovsh&labelColor=171e21
 [golangci-lint]: https://github.com/northwood-labs/package-building/actions/workflows/build-golangci-lint.yml
@@ -174,10 +178,14 @@
 [infracost-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-infracost.yml?style=flat-square&label=infracost&labelColor=171e21
 [jp]: https://github.com/northwood-labs/package-building/actions/workflows/build-jp.yml
 [jp-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-jp.yml?style=flat-square&label=jp&labelColor=171e21
+[jq]: https://github.com/northwood-labs/package-building/actions/workflows/build-jq.yml
+[jq-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-jq.yml?style=flat-square&label=jq&labelColor=171e21
 [lefthook]: https://github.com/northwood-labs/package-building/actions/workflows/build-lefthook.yml
 [lefthook-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-lefthook.yml?style=flat-square&label=lefthook&labelColor=171e21
 [licensei]: https://github.com/northwood-labs/package-building/actions/workflows/build-licensei.yml
 [licensei-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-licensei.yml?style=flat-square&label=licensei&labelColor=171e21
+[lychee]: https://github.com/northwood-labs/package-building/actions/workflows/build-lychee.yml
+[lychee-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-lychee.yml?style=flat-square&label=lychee&labelColor=171e21
 [nfpm]: https://github.com/northwood-labs/package-building/actions/workflows/build-nfpm.yml
 [nfpm-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-nfpm.yml?style=flat-square&label=nfpm&labelColor=171e21
 [osv-scanner]: https://github.com/northwood-labs/package-building/actions/workflows/build-osv-scanner.yml
