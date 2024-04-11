@@ -1,4 +1,4 @@
-<!-- Last used: 01:25 -->
+<!-- Last used: 01:15 -->
 
 | ✓                                                                                                 | Package                                                                                                     | Version | Toolchain  |    Has Release?    | Runs    |
 |---------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|---------|------------|:------------------:|---------|
@@ -46,7 +46,6 @@
 | ![[glow][glow]][glow-svg]                                                                         | [glow](https://github.com/charmbracelet/glow)                                                               | latest  | Go         | :white_check_mark: | `15:20` |
 | ![[go-binsize-treemap][go-binsize-treemap]][go-binsize-treemap-svg]                               | [go-binsize-treemap](https://github.com/nikolaydubina/go-binsize-treemap)                                   | latest  | Go         |        :x:         | `06:10` |
 | ![[go-consistent][go-consistent]][go-consistent-svg]                                              | [go-consistent](https://github.com/quasilyte/go-consistent)                                                 | latest  | Go         |        :x:         | `06:20` |
-|                                                                                                   | [go-containerregistry](https://github.com/google/go-containerregistry)                                      | latest  | Go         | :white_check_mark: | `01:25` |
 | ![[go-cover-treemap][go-cover-treemap]][go-cover-treemap-svg]                                     | [go-cover-treemap](https://github.com/nikolaydubina/go-cover-treemap)                                       | latest  | Go         |        :x:         | `06:30` |
 | ![[gocovsh][gocovsh]][gocovsh-svg]                                                                | [gocovsh](https://github.com/orlangure/gocovsh)                                                             | latest  | Go         | :white_check_mark: | `06:40` |
 |                                                                                                   | [godoc](https://golang.org/x/tools/cmd/godoc)                                                               | latest  | Go         |        :x:         | `06:50` |
