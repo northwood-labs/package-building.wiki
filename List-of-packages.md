@@ -1,3 +1,5 @@
+<!-- Last used: 01:25 -->
+
 | ✓                                                                                                 | Package                                                                                                     | Version | Toolchain  |    Has Release?    | Runs    |
 |---------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|---------|------------|:------------------:|---------|
 | ![[1password-cli][1password-cli]][1password-cli-svg]                                              | [1password-cli](https://developer.1password.com/docs/cli)                                                   | latest  | N/A        | :white_check_mark: | `00:00` |
@@ -23,11 +25,11 @@
 |                                                                                                   | [container-canary](https://github.com/nvidia/container-canary)                                              | latest  | Go         |        :x:         | `04:20` |
 | ![[cosign][cosign]][cosign-svg]                                                                   | [cosign](https://github.com/sigstore/cosign)                                                                | latest  | Go         | :white_check_mark: | `03:10` |
 |                                                                                                   | [crane](https://github.com/google/go-containerregistry)                                                     | latest  | Go         |        :x:         | `03:20` |
-|                                                                                                   | [diffoci](https://github.com/reproducible-containers/diffoci)                                               | latest  | Go         | :white_check_mark: | `03:00` |
+| ![[diffoci][diffoci]][diffoci-svg]                                                                | [diffoci](https://github.com/reproducible-containers/diffoci)                                               | latest  | Go         | :white_check_mark: | `03:00` |
 | ![[direnv][direnv]][direnv-svg]                                                                   | [direnv](https://github.com/direnv/direnv)                                                                  | latest  | Go         | :white_check_mark: | `03:30` |
 | ![[dive][dive]][dive-svg]                                                                         | [dive](https://github.com/wagoodman/dive)                                                                   | latest  | Go         | :white_check_mark: | `03:40` |
-|                                                                                                   | [docker-buildx](https://github.com/docker/buildx)                                                           | latest  | Go         | :white_check_mark: | `03:50` |
-|                                                                                                   | [docker-compose](https://github.com/docker/compose)                                                         | latest  | Go         | :white_check_mark: | `04:00` |
+| ![[docker-buildx][docker-buildx]][docker-buildx-svg]                                              | [docker-buildx](https://github.com/docker/buildx)                                                           | latest  | Go         | :white_check_mark: | `03:50` |
+| ![[docker-compose][docker-compose]][docker-compose-svg]                                           | [docker-compose](https://github.com/docker/compose)                                                         | latest  | Go         | :white_check_mark: | `04:00` |
 |                                                                                                   | [download-asset](https://github.com/northwood-labs/download-asset)                                          | latest  | Go         |        :x:         |         |
 | ![[driftwood][driftwood]][driftwood-svg]                                                          | [driftwood](https://github.com/trufflesecurity/driftwood)                                                   | latest  | Go         | :white_check_mark: | `04:10` |
 | ![[editorconfig-checker][editorconfig-checker]][editorconfig-checker-svg]                         | [editorconfig-checker](https://github.com/editorconfig-checker/editorconfig-checker)                        | latest  | Go         | :white_check_mark: | `04:30` |
@@ -44,6 +46,7 @@
 | ![[glow][glow]][glow-svg]                                                                         | [glow](https://github.com/charmbracelet/glow)                                                               | latest  | Go         | :white_check_mark: | `15:20` |
 | ![[go-binsize-treemap][go-binsize-treemap]][go-binsize-treemap-svg]                               | [go-binsize-treemap](https://github.com/nikolaydubina/go-binsize-treemap)                                   | latest  | Go         |        :x:         | `06:10` |
 | ![[go-consistent][go-consistent]][go-consistent-svg]                                              | [go-consistent](https://github.com/quasilyte/go-consistent)                                                 | latest  | Go         |        :x:         | `06:20` |
+|                                                                                                   | [go-containerregistry](https://github.com/google/go-containerregistry)                                      | latest  | Go         | :white_check_mark: | `01:25` |
 | ![[go-cover-treemap][go-cover-treemap]][go-cover-treemap-svg]                                     | [go-cover-treemap](https://github.com/nikolaydubina/go-cover-treemap)                                       | latest  | Go         |        :x:         | `06:30` |
 | ![[gocovsh][gocovsh]][gocovsh-svg]                                                                | [gocovsh](https://github.com/orlangure/gocovsh)                                                             | latest  | Go         | :white_check_mark: | `06:40` |
 |                                                                                                   | [godoc](https://golang.org/x/tools/cmd/godoc)                                                               | latest  | Go         |        :x:         | `06:50` |
@@ -168,10 +171,16 @@
 [cloud-nuke-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-cloud-nuke.yml?style=flat-square&label=cloud-nuke&labelColor=171e21
 [cosign]: https://github.com/northwood-labs/package-building/actions/workflows/build-cosign.yml
 [cosign-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-cosign.yml?style=flat-square&label=cosign&labelColor=171e21
+[diffoci]: https://github.com/northwood-labs/package-building/actions/workflows/build-diffoci.yml
+[diffoci-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-diffoci.yml?style=flat-square&label=diffoci&labelColor=171e21
 [direnv]: https://github.com/northwood-labs/package-building/actions/workflows/build-direnv.yml
 [direnv-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-direnv.yml?style=flat-square&label=direnv&labelColor=171e21
 [dive]: https://github.com/northwood-labs/package-building/actions/workflows/build-dive.yml
 [dive-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-dive.yml?style=flat-square&label=dive&labelColor=171e21
+[docker-buildx]: https://github.com/northwood-labs/package-building/actions/workflows/build-docker-buildx.yml
+[docker-buildx-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-docker-buildx.yml?style=flat-square&label=docker-buildx&labelColor=171e21
+[docker-compose]: https://github.com/northwood-labs/package-building/actions/workflows/build-docker-compose.yml
+[docker-compose-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-docker-compose.yml?style=flat-square&label=docker-compose&labelColor=171e21
 [driftwood]: https://github.com/northwood-labs/package-building/actions/workflows/build-driftwood.yml
 [driftwood-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-driftwood.yml?style=flat-square&label=driftwood&labelColor=171e21
 [editorconfig-checker]: https://github.com/northwood-labs/package-building/actions/workflows/build-editorconfig-checker.yml
