@@ -4,10 +4,10 @@
 |---------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|---------|------------|:------------------:|---------|
 | ![[1password-cli][1password-cli]][1password-cli-svg]                                              | [1password-cli](https://developer.1password.com/docs/cli)                                                   | latest  | N/A        | :white_check_mark: | `00:00` |
 | ![[actionlint][actionlint]][actionlint-svg]                                                       | [actionlint](https://github.com/rhysd/actionlint)                                                           | latest  | Go         | :white_check_mark: | `00:10` |
-|                                                                                                   | [amazon-cloudwatch-agent](https://github.com/aws/amazon-cloudwatch-agent)                                   | latest  | Go         |        :x:         | `00:20` |
-|                                                                                                   | [amazon-ssm-agent](https://github.com/aws/amazon-ssm-agent)                                                 | latest  | Go         |        :x:         | `00:30` |
+| ![[amazon-cloudwatch-agent][amazon-cloudwatch-agent]][amazon-cloudwatch-agent-svg]                | [amazon-cloudwatch-agent](https://github.com/aws/amazon-cloudwatch-agent)                                   | latest  | Go         |        :x:         | `00:20` |
+| ![[amazon-ssm-agent][amazon-ssm-agent]][amazon-ssm-agent-svg]                                     | [amazon-ssm-agent](https://github.com/aws/amazon-ssm-agent)                                                 | latest  | Go         |        :x:         | `00:30` |
 |                                                                                                   | [assume-spoke-role](https://github.com/northwood-labs/assume-spoke-role)                                    | latest  | Go         |        :x:         |         |
-|                                                                                                   | [aws-session-manager-plugin](https://github.com/aws/session-manager-plugin)                                 | latest  | Go         |        :x:         | `00:40` |
+| ![[aws-session-manager-plugin][aws-session-manager-plugin]][aws-session-manager-plugin-svg]       | [aws-session-manager-plugin](https://github.com/aws/session-manager-plugin)                                 | latest  | Go         |        :x:         | `00:40` |
 | ![[aws-vault][aws-vault]][aws-vault-svg]                                                          | [aws-vault](https://github.com/99designs/aws-vault)                                                         | latest  | Go         | :white_check_mark: | `00:50` |
 |                                                                                                   | [awscli](https://github.com/aws/aws-cli)                                                                    | latest  | Python     | :white_check_mark: | `01:00` |
 |                                                                                                   | [bash@5.2](https://www.gnu.org/software/bash/)                                                              | v5.2    | C/C++      |        :x:         | `01:10` |
@@ -22,9 +22,9 @@
 |                                                                                                   | [chromium](https://www.chromium.org/Home/)                                                                  | latest  | C/C++      | :white_check_mark: | `02:30` |
 | ![[cloud-nuke][cloud-nuke]][cloud-nuke-svg]                                                       | [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke)                                                    | latest  | Go         | :white_check_mark: | `02:40` |
 |                                                                                                   | [cmark-gfm](https://github.com/github/cmark-gfm)                                                            | latest  | C/C++      |        :x:         | `02:50` |
-|                                                                                                   | [container-canary](https://github.com/nvidia/container-canary)                                              | latest  | Go         |        :x:         | `04:20` |
+| ![[container-canary][container-canary]][container-canary-svg]                                     | [container-canary](https://github.com/nvidia/container-canary)                                              | latest  | Go         |        :x:         | `04:20` |
 | ![[cosign][cosign]][cosign-svg]                                                                   | [cosign](https://github.com/sigstore/cosign)                                                                | latest  | Go         | :white_check_mark: | `03:10` |
-|                                                                                                   | [crane](https://github.com/google/go-containerregistry)                                                     | latest  | Go         |        :x:         | `03:20` |
+| ![[crane][crane]][crane-svg]                                                                      | [crane](https://github.com/google/go-containerregistry)                                                     | latest  | Go         |        :x:         | `03:20` |
 | ![[diffoci][diffoci]][diffoci-svg]                                                                | [diffoci](https://github.com/reproducible-containers/diffoci)                                               | latest  | Go         | :white_check_mark: | `03:00` |
 | ![[direnv][direnv]][direnv-svg]                                                                   | [direnv](https://github.com/direnv/direnv)                                                                  | latest  | Go         | :white_check_mark: | `03:30` |
 | ![[dive][dive]][dive-svg]                                                                         | [dive](https://github.com/wagoodman/dive)                                                                   | latest  | Go         | :white_check_mark: | `03:40` |
@@ -162,14 +162,24 @@
 [1password-cli-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-1password-cli.yml?style=flat-square&label=1password-cli&labelColor=171e21
 [actionlint]: https://github.com/northwood-labs/package-building/actions/workflows/build-actionlint.yml
 [actionlint-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-actionlint.yml?style=flat-square&label=actionlint&labelColor=171e21
+[amazon-cloudwatch-agent]: https://github.com/northwood-labs/package-building/actions/workflows/build-amazon-cloudwatch-agent.yml
+[amazon-cloudwatch-agent-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-amazon-cloudwatch-agent.yml?style=flat-square&label=amazon-cloudwatch-agent&labelColor=171e21
+[amazon-ssm-agent]: https://github.com/northwood-labs/package-building/actions/workflows/build-amazon-ssm-agent.yml
+[amazon-ssm-agent-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-amazon-ssm-agent.yml?style=flat-square&label=amazon-ssm-agent&labelColor=171e21
+[aws-session-manager-plugin]: https://github.com/northwood-labs/package-building/actions/workflows/build-aws-session-manager-plugin.yml
+[aws-session-manager-plugin-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-aws-session-manager-plugin.yml?style=flat-square&label=aws-session-manager-plugin&labelColor=171e21
 [aws-vault]: https://github.com/northwood-labs/package-building/actions/workflows/build-aws-vault.yml
 [aws-vault-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-aws-vault.yml?style=flat-square&label=aws-vault&labelColor=171e21
 [chamber]: https://github.com/northwood-labs/package-building/actions/workflows/build-chamber.yml
 [chamber-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-chamber.yml?style=flat-square&label=chamber&labelColor=171e21
 [cloud-nuke]: https://github.com/northwood-labs/package-building/actions/workflows/build-cloud-nuke.yml
 [cloud-nuke-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-cloud-nuke.yml?style=flat-square&label=cloud-nuke&labelColor=171e21
+[container-canary]: https://github.com/northwood-labs/package-building/actions/workflows/build-container-canary.yml
+[container-canary-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-container-canary.yml?style=flat-square&label=container-canary&labelColor=171e21
 [cosign]: https://github.com/northwood-labs/package-building/actions/workflows/build-cosign.yml
 [cosign-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-cosign.yml?style=flat-square&label=cosign&labelColor=171e21
+[crane]: https://github.com/northwood-labs/package-building/actions/workflows/build-crane.yml
+[crane-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-crane.yml?style=flat-square&label=crane&labelColor=171e21
 [diffoci]: https://github.com/northwood-labs/package-building/actions/workflows/build-diffoci.yml
 [diffoci-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-diffoci.yml?style=flat-square&label=diffoci&labelColor=171e21
 [direnv]: https://github.com/northwood-labs/package-building/actions/workflows/build-direnv.yml
