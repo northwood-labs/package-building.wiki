@@ -13,7 +13,7 @@
 |                                                                                                   | [bash@5.2](https://www.gnu.org/software/bash/)                                                              | v5.2    | C/C++      |        :x:         | `01:10` |
 |                                                                                                   | [bat](https://github.com/sharkdp/bat)                                                                       | latest  | Rust       | :white_check_mark: | `01:20` |
 |                                                                                                   | [bats-core](https://github.com/bats-core/bats-core)                                                         | latest  | Bash       |        :x:         | `01:30` |
-|                                                                                                   | [benchstat](https://golang.org/x/perf/cmd/benchstat)                                                        | latest  | Go         |        :x:         | `01:40` |
+| ![[benchstat][benchstat]][benchstat-svg]                                                          | [benchstat](https://golang.org/x/perf/cmd/benchstat)                                                        | latest  | Go         |        :x:         | `01:40` |
 |                                                                                                   | [bpftop](https://github.com/Netflix/bpftop)                                                                 | latest  | Rust       |        :x:         | `07:50` |
 |                                                                                                   | [btop](https://github.com/aristocratos/btop)                                                                | latest  | C/C++      |        :x:         | `01:50` |
 |                                                                                                   | [cfn-lint](https://github.com/aws-cloudformation/cfn-lint)                                                  | latest  | Python     |        :x:         | `02:00` |
@@ -87,7 +87,7 @@
 |                                                                                                   | [poetry](https://github.com/python-poetry/poetry)                                                           | latest  | Python     | :white_check_mark: | `12:40` |
 |                                                                                                   | [pre-commit](https://github.com/pre-commit/pre-commit)                                                      | latest  | Python     | :white_check_mark: | `12:50` |
 |                                                                                                   | [python@3.12](https://github.com/python/cpython)                                                            | v3.12   | C/C++      |        :x:         | `13:00` |
-|                                                                                                   | [reviewdog](https://github.com/reviewdog/reviewdog)                                                         | latest  | Go         |        :x:         | `13:10` |
+| ![[reviewdog][reviewdog]][reviewdog-svg]                                                          | [reviewdog](https://github.com/reviewdog/reviewdog)                                                         | latest  | Go         |        :x:         | `13:10` |
 | ![[semantic-release][semantic-release]][semantic-release-svg]                                     | [semantic-release](https://github.com/go-semantic-release/semantic-release)                                 | latest  | Go         | :white_check_mark: | `17:40` |
 | ![[shellcheck][shellcheck]][shellcheck-svg]                                                       | [shellcheck](https://github.com/koalaman/shellcheck)                                                        | latest  | Haskell    | :white_check_mark: | `13:20` |
 | ![[shfmt][shfmt]][shfmt-svg]                                                                      | [shfmt](https://github.com/mvdan/sh)                                                                        | latest  | Go         | :white_check_mark: | `13:30` |
@@ -170,6 +170,8 @@
 [aws-session-manager-plugin-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-aws-session-manager-plugin.yml?style=flat-square&label=aws-session-manager-plugin&labelColor=171e21
 [aws-vault]: https://github.com/northwood-labs/package-building/actions/workflows/build-aws-vault.yml
 [aws-vault-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-aws-vault.yml?style=flat-square&label=aws-vault&labelColor=171e21
+[benchstat]: https://github.com/northwood-labs/package-building/actions/workflows/build-benchstat.yml
+[benchstat-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-benchstat.yml?style=flat-square&label=benchstat&labelColor=171e21
 [chamber]: https://github.com/northwood-labs/package-building/actions/workflows/build-chamber.yml
 [chamber-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-chamber.yml?style=flat-square&label=chamber&labelColor=171e21
 [cloud-nuke]: https://github.com/northwood-labs/package-building/actions/workflows/build-cloud-nuke.yml
@@ -272,6 +274,8 @@
 [osv-scanner-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-osv-scanner.yml?style=flat-square&label=osv-scanner&labelColor=171e21
 [pandoc3]: https://github.com/northwood-labs/package-building/actions/workflows/build-pandoc3.yml
 [pandoc3-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-pandoc3.yml?style=flat-square&label=pandoc3&labelColor=171e21
+[reviewdog]: https://github.com/northwood-labs/package-building/actions/workflows/build-reviewdog.yml
+[reviewdog-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-reviewdog.yml?style=flat-square&label=reviewdog&labelColor=171e21
 [semantic-release]: https://github.com/northwood-labs/package-building/actions/workflows/build-semantic-release.yml
 [semantic-release-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-semantic-release.yml?style=flat-square&label=semantic-release&labelColor=171e21
 [shellcheck]: https://github.com/northwood-labs/package-building/actions/workflows/build-shellcheck.yml
