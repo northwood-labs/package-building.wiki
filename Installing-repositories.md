@@ -32,4 +32,29 @@ apt-get clean && apt-get autoclean && apt-get -y update
 
 ## Amazon Linux 2
 
+```bash
+# Prerequisites
+yum -y update
+
+# Add the signing public key
+rpm --import https://nwlabs-381491855445-package-builder.s3.amazonaws.com/signing.key.asc
+rpm --import https://nwlabs-381491855445-package-builder.s3.amazonaws.com/amazon-ssm-agent-exp20250217.asc
+
+# Add the definition
+cat << EOF > /etc/yum.repos.d/northwood-labs.repo
+[northwood-labs-amzn2]
+name="Northwood Labs: Amazon Linux 2 Packages"
+baseurl=https://nwlabs-381491855445-package-builder.s3.amazonaws.com/rpm/amazonlinux/2/\$basearch/
+enabled=1
+gpgcheck=1
+gpgkey=https://nwlabs-381491855445-package-builder.s3.amazonaws.com/signing.key.asc
+priority=1
+check_obsoletes=1
+skip_if_unavailable=1
+EOF
+
+# Update the package index
+yum clean all && rm -rf /var/cache/yum && yum -y update
+```
+
 ## Amazon Linux 2023
