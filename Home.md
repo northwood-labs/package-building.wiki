@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **STATUS:** Generally working, but unreliable. Planning to move storage from [Amazon S3](http://aws.amazon.com/s3/) → [Cloudflare R2](https://www.cloudflare.com/developer-platform/r2/). This means that URLs and endpoints will change. DO NOT RELY ON THIS.
+
 ## Constraints
 
 * [[ Target operating systems ]]
