@@ -2,6 +2,8 @@
 
 ## Ubuntu
 
+Install repository:
+
 ```bash
 # Prerequisites
 apt-get -y update
@@ -32,6 +34,8 @@ apt-get clean && apt-get autoclean && apt-get -y update
 
 ## Amazon Linux 2
 
+Install repository:
+
 ```bash
 # Prerequisites
 yum -y update
@@ -57,4 +61,55 @@ EOF
 yum clean all && rm -rf /var/cache/yum && yum -y update
 ```
 
+List available packages:
+
+```bash
+yum list | grep -i northwood-labs
+```
+
+List all available versions of all packages:
+
+```bash
+yum list --showduplicates | grep -i northwood-labs
+```
+
 ## Amazon Linux 2023
+
+Install repository:
+
+```bash
+# Prerequisites
+dnf -y update
+
+# Add the signing public key
+rpm --import https://nwlabs-381491855445-package-builder.s3.amazonaws.com/signing.key.asc
+rpm --import https://nwlabs-381491855445-package-builder.s3.amazonaws.com/amazon-ssm-agent-exp20250217.asc
+
+# Add the definition
+cat << EOF > /etc/yum.repos.d/northwood-labs.repo
+[northwood-labs-amzn2023]
+name="Northwood Labs: Amazon Linux 2023 Packages"
+baseurl=https://nwlabs-381491855445-package-builder.s3.amazonaws.com/rpm/amazonlinux/2023/\$basearch/
+enabled=1
+gpgcheck=1
+gpgkey=https://nwlabs-381491855445-package-builder.s3.amazonaws.com/signing.key.asc
+priority=1
+check_obsoletes=1
+skip_if_unavailable=1
+EOF
+
+# Update the package index
+dnf clean all && rm -rf /var/cache/dnf && dnf -y update
+```
+
+List available packages:
+
+```bash
+dnf list | grep -i northwood-labs
+```
+
+List all available versions of all packages:
+
+```bash
+dnf list --showduplicates | grep -i northwood-labs
+```
