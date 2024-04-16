@@ -37,7 +37,7 @@ apt-get clean && apt-get autoclean && apt-get -y update
 Install repository:
 
 ```bash
-curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/amzn-2.sh | sh
+curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/amzn-2.sh | bash
 ```
 
 List available packages:
@@ -57,7 +57,7 @@ yum list --showduplicates | grep -i northwood-labs
 Install repository:
 
 ```bash
-curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/amzn-2023.sh | sh
+curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/amzn-2023.sh | bash
 ```
 
 List available packages:
