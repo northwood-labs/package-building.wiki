@@ -23,8 +23,6 @@ wget -q -O - https://nwlabs-381491855445-package-builder.s3.amazonaws.com/apt/di
 > [!CAUTION]
 > We leverage [GoReleaser] and [nFPM] to build our packages. Although the packages are GPG-signed, they are signed in a way that Amazon Linux 2 is too old to support. (Support for sub-key signing wasn't added to `rpm` until v4.12.x.) As a result, we've disabled GPG signature validation for Amazon Linux 2.
 
-https://technosorcery.net/blog/2010/10/pitfalls-with-rpm-and-gpg/
-
 Install repository:
 
 ```bash
