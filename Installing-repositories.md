@@ -21,12 +21,13 @@ wget -q -O - https://nwlabs-381491855445-package-builder.s3.amazonaws.com/apt/di
 ## Amazon Linux 2
 
 > [!CAUTION]
-> Although the packages are GPG-signed, they are signed in a way that Amazon Linux 2 is too old to support. (They use a sub-key for signing instead of a primary key. Added in `rpm` 4.12.x.)
+> We leverage [GoReleaser] and [nFPM] to build our packages. Although the packages are GPG-signed, they are signed in a way that Amazon Linux 2 is too old to support. (Support for sub-key signing wasn't added to `rpm` until v4.12.x.) Until we rebuild these packages, you'll need to skip the GPG verification.
 >
 > ```bash
 > yum -y install --nogpgcheck {package}
 > ```
 
+https://technosorcery.net/blog/2010/10/pitfalls-with-rpm-and-gpg/
 
 Install repository:
 
@@ -65,3 +66,6 @@ List all available versions of all packages:
 ```bash
 dnf list --showduplicates | grep -i northwood-labs
 ```
+
+[GoReleaser]:
+[nFPM]:
