@@ -3,7 +3,7 @@
 Install repository:
 
 ```bash
-curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/alpine.sh | bash
+curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/alpine.sh | sh
 ```
 
 List available packages:
