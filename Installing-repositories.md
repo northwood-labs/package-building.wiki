@@ -20,6 +20,14 @@ wget -q -O - https://nwlabs-381491855445-package-builder.s3.amazonaws.com/apt/di
 
 ## Amazon Linux 2
 
+> [!CAUTION]
+> Although the packages are GPG-signed, they are signed in a way that Amazon Linux 2 is too old to support. (They use a sub-key for signing instead of a primary key. Added in `rpm` 4.12.x.)
+>
+> ```bash
+> yum -y install --nogpgcheck {package}
+> ```
+
+
 Install repository:
 
 ```bash
