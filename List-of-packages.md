@@ -79,7 +79,7 @@
 |                                                                                                   | [msedge](https://www.microsoft.com/en-us/edge/download?form=MA13FJ)                                         | latest  | C/C++      | :white_check_mark: | `11:20` |
 | ![[ncdu][ncdu]][ncdu-svg]                                                                         | [ncdu](https://dev.yorhel.nl/ncdu)                                                                          | latest  | Zig        | :white_check_mark: | `11:30` |
 | ![[nfpm][nfpm]][nfpm-svg]                                                                         | [nfpm](https://github.com/goreleaser/nfpm)                                                                  | latest  | Go         | :white_check_mark: | `11:40` |
-|                                                                                                   | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
+| ![[opentofu][opentofu]][opentofu-svg]                                                             | [opentofu](https://github.com/opentofu/opentofu)                                                            | latest  | Meta       | :white_check_mark: | `11:50` |
 |                                                                                                   | [osquery](https://github.com/osquery/osquery)                                                               | latest  | C/C++      | :white_check_mark: | `12:00` |
 | ![[osv-scanner][osv-scanner]][osv-scanner-svg]                                                    | [osv-scanner](https://github.com/google/osv-scanner)                                                        | latest  | Go         | :white_check_mark: | `12:10` |
 | ![[pandoc3][pandoc3]][pandoc3-svg]                                                                | [pandoc](https://pandoc.org/installing.html)                                                                | latest  | Haskell    | :white_check_mark: | `12:20` |
@@ -99,7 +99,7 @@
 |                                                                                                   | [taplo](https://github.com/tamasfe/taplo)                                                                   | latest  | Rust       |        :x:         | `13:10` |
 | ![[tenv][tenv]][tenv-svg]                                                                         | [tenv](https://github.com/tofuutils/tenv)                                                                   | latest  | Go         | :white_check_mark: | `14:20` |
 | ![[terraform-docs][terraform-docs]][terraform-docs-svg]                                           | [terraform-docs](https://github.com/terraform-docs/terraform-docs)                                          | latest  | Go         | :white_check_mark: | `14:30` |
-|                                                                                                   | [terraform](https://github.com/hashicorp/terraform)                                                         | latest  | Meta       | :white_check_mark: | `14:40` |
+| ![[terraform][terraform]][terraform-svg]                                                          | [terraform](https://github.com/hashicorp/terraform)                                                         | latest  | Meta       | :white_check_mark: | `14:40` |
 | ![[terraformer][terraformer]][terraformer-svg]                                                    | [terraformer](https://github.com/GoogleCloudPlatform/terraformer)                                           | latest  | Go         | :white_check_mark: | `14:50` |
 | ![[terraformer-alicloud][terraformer-alicloud]][terraformer-alicloud-svg]                         | [terraformer-alicloud](https://github.com/GoogleCloudPlatform/terraformer)                                  | latest  | Go         | :white_check_mark: | `18:00` |
 | ![[terraformer-auth0][terraformer-auth0]][terraformer-auth0-svg]                                  | [terraformer-auth0](https://github.com/GoogleCloudPlatform/terraformer)                                     | latest  | Go         | :white_check_mark: | `18:10` |
@@ -145,7 +145,7 @@
 | ![[terraformer-vultr][terraformer-vultr]][terraformer-vultr-svg]                                  | [terraformer-vultr](https://github.com/GoogleCloudPlatform/terraformer)                                     | latest  | Go         | :white_check_mark: | `00:55` |
 | ![[terraformer-xenorchestra][terraformer-xenorchestra]][terraformer-xenorchestra-svg]             | [terraformer-xenorchestra](https://github.com/GoogleCloudPlatform/terraformer)                              | latest  | Go         | :white_check_mark: | `01:05` |
 | ![[terraformer-yandex][terraformer-yandex]][terraformer-yandex-svg]                               | [terraformer-yandex](https://github.com/GoogleCloudPlatform/terraformer)                                    | latest  | Go         | :white_check_mark: | `01:15` |
-|                                                                                                   | [terragrunt](https://github.com/gruntwork-io/terragrunt)                                                    | latest  | Meta       | :white_check_mark: | `15:00` |
+| ![[terragrunt][terragrunt]][terragrunt-svg]                                                       | [terragrunt](https://github.com/gruntwork-io/terragrunt)                                                    | latest  | Meta       | :white_check_mark: | `15:00` |
 | ![[tflint][tflint]][tflint-svg]                                                                   | [tflint](https://github.com/terraform-linters/tflint)                                                       | latest  | Go         | :white_check_mark: | `15:40` |
 | ![[tfschema][tfschema]][tfschema-svg]                                                             | [tfschema](https://github.com/minamijoyo/tfschema)                                                          | latest  | Go         | :white_check_mark: | `15:50` |
 | ![[tomljson][tomljson]][tomljson-svg]                                                             | [tomljson](https://github.com/pelletier/go-toml)                                                            | latest  | Go         | :white_check_mark: | `16:00` |
@@ -270,6 +270,8 @@
 [ncdu-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-ncdu.yml?style=flat-square&label=ncdu&labelColor=171e21
 [nfpm]: https://github.com/northwood-labs/package-building/actions/workflows/build-nfpm.yml
 [nfpm-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-nfpm.yml?style=flat-square&label=nfpm&labelColor=171e21
+[opentofu]: https://github.com/northwood-labs/package-building/actions/workflows/build-opentofu.yml
+[opentofu-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-opentofu.yml?style=flat-square&label=opentofu&labelColor=171e21
 [osv-scanner]: https://github.com/northwood-labs/package-building/actions/workflows/build-osv-scanner.yml
 [osv-scanner-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-osv-scanner.yml?style=flat-square&label=osv-scanner&labelColor=171e21
 [pandoc3]: https://github.com/northwood-labs/package-building/actions/workflows/build-pandoc3.yml
@@ -294,6 +296,8 @@
 [tenv-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-tenv.yml?style=flat-square&label=tenv&labelColor=171e21
 [terraform-docs]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraform-docs.yml
 [terraform-docs-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-terraform-docs.yml?style=flat-square&label=terraform-docs&labelColor=171e21
+[terraform]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraform.yml
+[terraform-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-terraform.yml?style=flat-square&label=terraform&labelColor=171e21
 [terraformer-alicloud]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraformer-alicloud.yml
 [terraformer-alicloud-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-terraformer-alicloud.yml?style=flat-square&label=terraformer-alicloud&labelColor=171e21
 [terraformer-auth0]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraformer-auth0.yml
@@ -384,6 +388,8 @@
 [terraformer-yandex-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-terraformer-yandex.yml?style=flat-square&label=terraformer-yandex&labelColor=171e21
 [terraformer]: https://github.com/northwood-labs/package-building/actions/workflows/build-terraformer.yml
 [terraformer-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-terraformer.yml?style=flat-square&label=terraformer&labelColor=171e21
+[terragrunt]: https://github.com/northwood-labs/package-building/actions/workflows/build-terragrunt.yml
+[terragrunt-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-terragrunt.yml?style=flat-square&label=terragrunt&labelColor=171e21
 [tflint]: https://github.com/northwood-labs/package-building/actions/workflows/build-tflint.yml
 [tflint-svg]: https://img.shields.io/github/actions/workflow/status/northwood-labs/package-building/build-tflint.yml?style=flat-square&label=tflint&labelColor=171e21
 [tfschema]: https://github.com/northwood-labs/package-building/actions/workflows/build-tfschema.yml
