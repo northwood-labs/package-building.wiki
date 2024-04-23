@@ -1,5 +1,8 @@
 ## Alpine Linux
 
+> [!TIP]
+> Some packages rely on a stable Node.js installation. We recommend [node:alpine](https://hub.docker.com/_/node) Docker images.
+
 Install repository:
 
 ```bash
@@ -19,6 +22,9 @@ List all available versions of all packages:
 ```
 
 ## Ubuntu
+
+> [!TIP]
+> Some packages rely on a stable Node.js installation. We recommend [nodesource/distributions](https://github.com/#debian-and-ubuntu-based-distributions).
 
 Install repository:
 
@@ -41,6 +47,9 @@ wget -q -O - https://nwlabs-381491855445-package-builder.s3.amazonaws.com/apt/di
 > [!CAUTION]
 > We leverage [GoReleaser] and [nFPM] to build our packages. Although the packages are GPG-signed, they are signed in a way that Amazon Linux 2 is too old to support. (Support for sub-key signing wasn't added to `rpm` until v4.12.x.) As a result, we've disabled GPG signature validation for Amazon Linux 2.
 
+> [!TIP]
+> Some packages rely on a stable Node.js installation. We recommend [nodesource/distributions](https://github.com/nodesource/distributions#enterprise-linux-based-distributions).
+
 Install repository:
 
 ```bash
@@ -60,6 +69,9 @@ yum list --showduplicates | grep -i northwood-labs
 ```
 
 ## Amazon Linux 2023
+
+> [!TIP]
+> Some packages rely on a stable Node.js installation. We recommend [nodesource/distributions](https://github.com/nodesource/distributions#enterprise-linux-based-distributions).
 
 Install repository:
 
