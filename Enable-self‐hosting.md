@@ -1,4 +1,5 @@
-Tracking work in <https://github.com/northwood-labs/package-building/milestone/2>.
+> [!NOTE]
+> Tracking work in <https://github.com/northwood-labs/package-building/milestone/2>.
 
 ## Where we started
 
