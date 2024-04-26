@@ -23,6 +23,7 @@ We want people to be able to self-host this system, and build their own packages
 * A different CI system should probably be a hard-fork of this project.
 * Ability to determine runner tags to use for `linux/amd64` runners as well as `linux/arm64` runners (if available). (Actions variables)
 * Ability to disable `linux/arm64` builds if not used. (Actions variables)
+* GitHub-hosted, `linux/arm64` runners are presently scheduled for the END of 2024.
 
 ### Auth tokens
 
