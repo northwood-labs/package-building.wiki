@@ -12,6 +12,8 @@ We want people to be able to self-host this system, and build their own packages
 ### Storage
 
 * Support S3-compatible APIs. (already done; need to validate)
+    * Add support for custom endpoints.
+    * Add support for custom credentials.
 * Support Artifactory. (should be able to test easily)
 
 ### Signing
