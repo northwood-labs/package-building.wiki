@@ -1,3 +1,5 @@
+Tracking work in <https://github.com/northwood-labs/package-building/milestone/2>.
+
 ## Where we started
 
 We started by scratching an itch. We built things out to get them to work as first priority.
