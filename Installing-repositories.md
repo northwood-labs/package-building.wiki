@@ -6,7 +6,7 @@
 Install repository:
 
 ```bash
-curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/alpine.sh | sh
+curl -Lf https://pkg.northwood-labs.com/installer/alpine.sh | sh
 ```
 
 List available packages:
@@ -30,13 +30,13 @@ Install repository:
 
 ```bash
 apt-get -y update && apt-get -y install wget
-wget -q -O - https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/ubuntu.sh | bash
+wget -q -O - https://pkg.northwood-labs.com/installer/ubuntu.sh | bash
 ```
 
 List available packages:
 
 ```bash
-wget -q -O - https://nwlabs-381491855445-package-builder.s3.amazonaws.com/apt/dists/$(lsb_release -cs)/main/binary-amd64/Packages |\
+wget -q -O - https://pkg.northwood-labs.com/apt/dists/$(lsb_release -cs)/main/binary-amd64/Packages |\
     grep -i -P "^(Package|Version):" | \
     tr '\n' ' ' | \
     sed -r 's,Package:\s((\w|-)+)\sVersion:\s([0-9a-z._~\-]+)\s?,\1 \3\n,g'
@@ -53,7 +53,7 @@ wget -q -O - https://nwlabs-381491855445-package-builder.s3.amazonaws.com/apt/di
 Install repository:
 
 ```bash
-curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/amzn-2.sh | bash
+curl -Lf https://pkg.northwood-labs.com/installer/amzn-2.sh | bash
 ```
 
 List available packages:
@@ -76,7 +76,7 @@ yum list --showduplicates | grep -i northwood-labs
 Install repository:
 
 ```bash
-curl -Lf https://nwlabs-381491855445-package-builder.s3.amazonaws.com/installer/amzn-2023.sh | bash
+curl -Lf https://pkg.northwood-labs.com/installer/amzn-2023.sh | bash
 ```
 
 List available packages:
