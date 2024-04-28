@@ -24,7 +24,7 @@ List all available versions of all packages:
 ## Ubuntu
 
 > [!TIP]
-> Some packages rely on a stable Node.js installation. We recommend [nodesource/distributions](https://github.com/nodesource/distributions#debian-and-ubuntu-based-distributions).
+> Some packages rely on a stable Node.js installation. We recommend [nodesource/distributions](https://github.com/nodesource/distributions#debian-and-ubuntu-based-distributions). For Go, we recommend <https://go.dev/wiki/Ubuntu>.
 
 Install repository:
 
