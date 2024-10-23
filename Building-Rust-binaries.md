@@ -12,8 +12,6 @@ With Rust, we often see a matrix of `[gnu, musl]` and `[aarch64, x86_64]`. I oft
 
 ## `serde_derive` is _unbuildable_ when virtualized
 
-While we have the right things in-place to be able to build `[aarch64, x86_64]` on `musl`, the `serde_derive` crate takes _so damn long_ to build.
+While we have the right things in-place to be able to build `[aarch64, x86_64]` on `musl`, the `serde_derive` crate takes _so damn long_ to build cross-architecture.
 
-GitHub Actions only provides `x86_64` runners. So if we want to cross-compile, we need to use Docker and QEMU to emulate Alpine Linux on arm64. While _virtualization_ is fast, _emulation_ is really slow. When attempting to compile [lychee](https://github.com/lycheeverse/lychee/) in this way, we timed-out a build after 6 hours.
-
-As a result, we may not be able to provide aarch64/musl builds of Rust projects until GitHub releases GitHub-hosted `arm64` runners.
+GitHub Actions only provides `x86_64` runners, so we've started using [Ubicloud](https://www.ubicloud.com/use-cases/github-actions) for `arm64` runners. Make sure that Rust projects are always built _natively_, and do not rely on virtualization.
